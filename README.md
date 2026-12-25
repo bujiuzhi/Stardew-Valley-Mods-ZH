@@ -4,6 +4,8 @@ Windows · 星露谷物语 **1.6.15** · SMAPI **4.5.2** · PowerShell **7.2+**
 
 [Mods](Mods) 已包含全部 71 个组件（含 SMAPI 自带的两个组件）、44 份中文语言表、实装 DLL 和 44 份配置。无需另下模组、打汉化补丁或携带本机备份。[查看模组清单](docs/模组清单.md)
 
+**实机验证**　2026-12-26 从 GitHub 克隆 `6798e85`，在本机隔离副本中安装并启动。SMAPI 加载了 43 个模组和 28 个内容包，临时标准农场使用沉浸式农场 2 地图，Automate 设置和里奇赛德村开场对白均显示中文。未验证 Steam 启动和旧存档兼容性。[完整验证记录](VALIDATION.md)
+
 **隐私与存档**　快照包含 Mods 内的玩家数据，仓库读者可以查看。游戏主存档不在其中。换机继续原农场前，请先确认云同步或单独备份 `%APPDATA%\StardewValley\Saves`。
 
 ## 新电脑首次安装
@@ -16,7 +18,7 @@ winget install --id Git.Git -e
 winget install --id Microsoft.PowerShell -e
 ```
 
-3. 退出游戏和 SMAPI。在游戏目录以外的短路径（例如 `D:\Games`）执行下列命令。按提示登录有仓库读取权限的 GitHub 账号。远程需已包含本次快照。
+3. 退出游戏和 SMAPI。在游戏目录以外的短路径（例如 `D:\Games`）执行下列命令。按提示登录有仓库读取权限的 GitHub 账号。
 
 ```powershell
 git clone https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git &&
@@ -24,7 +26,7 @@ git clone https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git &&
     pwsh -NoProfile -File ./scripts/Install-Mods.ps1 -Mode Install
 ```
 
-4. 脚本会检查版本、复制并校验文件、备份已有环境，再切换目录。启动 SMAPI，确认日志没有跳过模组，用临时标准农场验证沉浸式农场 2、中文设置和道具。不要直接打开旧地图存档。[验证范围](VALIDATION.md)
+4. 脚本会检查版本、复制并校验文件、备份已有环境，再切换目录。启动 SMAPI，核对日志中的 `Loaded 43 mods` 和 `Loaded 28 content packs`，确认没有跳过模组。先用临时标准农场检查沉浸式农场 2、中文设置和道具。不要直接打开旧地图存档。
 
 找不到游戏或有多个安装时，在安装命令末尾加 `-GamePath 'E:\steam\steamapps\common\Stardew Valley'`，替换为实际位置。只想演练时加 `-StageOnly`，不会切换目录。
 
