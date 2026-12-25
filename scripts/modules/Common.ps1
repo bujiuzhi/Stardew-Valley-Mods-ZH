@@ -43,7 +43,12 @@ function Test-ExcludedFile([string]$Name) {
 }
 
 function Test-MutableFile([string]$Name) {
-    $Name -match '(^|/)(config\.json$|config\.players/|Saves/|[^/]+\.save$)|(^|/)data/[^/]*\d{8,}[^/]*\.json$'
+    $Name -match '(^|/)config\.json$' -or (Test-PlayerFile $Name)
+}
+
+# 分享包和更新共用进度规则。玩家目录中即使有名为 config.json 的文件也不能随包分发。
+function Test-PlayerFile([string]$Name) {
+    $Name -match '(^|/)(config\.players/|Saves/|[^/]+\.save$)|(^|/)data/[^/]*\d{8,}[^/]*\.json$'
 }
 
 function Get-Settings([string]$File) {

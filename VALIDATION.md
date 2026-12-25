@@ -2,6 +2,10 @@
 
 2026-12-26（上海时间） · Windows · PowerShell 7.6.9 · 游戏 1.6.15 · SMAPI 4.5.2
 
+## 免账号安装与更新
+
+匿名下载公开分支 ZIP，完整校验 11,676 个文件。在隔离目录以 SMAPI 自带组件为起点执行 Update，未带入作者的玩家进度。离线分享包排除 37 个已识别的进度和玩家设置文件，保留 11,639 个文件，包括 44 份通用配置。使用分享包更新时，模拟的自定义按键、玩家配置和主存档均保留。备份位于解压包外。此项验证覆盖文件安装与迁移，未在另一台电脑上重新安装游戏或启动 Steam。
+
 ## 两个模组升级后的隔离启动
 
 Fashion Sense 7.6.0 取自 [作者发布包](https://github.com/Floogen/FashionSense/releases/tag/v7.6.0)。Passable Crops 1.3.2 取自 [作者源码](https://github.com/ncarigon/StardewValleyMods/tree/618be3d685c8793d3f0939fcdfa9f3687ebd6b31/PassableCrops)，使用 PowerShell 自带的 Roslyn 和本机游戏、SMAPI、Harmony 程序集编译为 Release DLL。仓库包含编译结果，换机无需编译。

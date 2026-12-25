@@ -27,6 +27,12 @@ try {
         if (!(Test-MutableFile $file)) { throw "漏掉玩家数据 $file" }
     }
     if (Test-MutableFile 'Sample/Data/festival.json') { throw '误排除资源文件' }
+    foreach ($file in 'Sample/config.players/config.json','Sample/Saves/config.json','Sample/data/农场_12345678.json','Sample/data/1.save') {
+        if (!(Test-PlayerFile $file)) { throw "分享包漏掉玩家数据 $file" }
+    }
+    foreach ($file in 'Sample/config.json','Sample/i18n/zh.json','Sample/data/spring.json') {
+        if (Test-PlayerFile $file) { throw "分享包误排除配置或资源 $file" }
+    }
     'fixture' | Set-Content "$fixture/desktop.ini"
     if ((Get-StaticIndex $fixture -Live).Count -ne 0 -or (Get-StaticIndex $fixture).Count -ne 1) {
         throw '已运行目录和仓库的杂项校验范围错误'

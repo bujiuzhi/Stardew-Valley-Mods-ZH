@@ -2,7 +2,7 @@
 .SYNOPSIS
 从仓库校验并安装模组，备份或切换失败时保留原环境。
 .PARAMETER Mode
-Install 完整复制私用快照。Update 保留本机玩家数据并合并配置。
+Install 完整复制当前包。Update 适用于朋友首次安装和后续更新，仅使用本机玩家数据并合并配置。
 .PARAMETER GamePath
 实际安装时校验游戏及 SMAPI，多个游戏安装时须指定目录。
 .PARAMETER StageOnly
@@ -67,13 +67,13 @@ if ($update) {
     # 运行进度只从本机迁移。只修改新建的隔离副本。
     foreach ($file in Get-RegularFiles $stage) {
         $relative=Get-RelativeName $stage $file
-        if ((Test-MutableFile $relative) -and $relative -notmatch '(^|/)config\.json$') {
+        if (Test-PlayerFile $relative) {
             [IO.File]::Delete($file)
         }
     }
     foreach ($file in $previousFiles) {
         $relative=Get-RelativeName $current $file
-        if (!(Test-MutableFile $relative) -or $relative -match '(^|/)config\.json$') { continue }
+        if (!(Test-PlayerFile $relative)) { continue }
         if ($removed | Where-Object { $file.StartsWith("$_\",[StringComparison]::OrdinalIgnoreCase) }) { continue }
         Copy-RegularFile $file "$stage/$relative"
     }
@@ -88,4 +88,6 @@ $statePath="$stage.json"
 $state | ConvertTo-Json -Depth 100 -WarningAction Stop | Set-Content -LiteralPath $statePath
 try { Switch-Mods $game $stage $backup $statePath }
 finally { [IO.File]::Delete($statePath) }
-Write-Host "请用 SMAPI 启动验证。回滚命令：./scripts/Restore-Mods.ps1 -GamePath '$game' -BackupPath '$backup'"
+# 回滚前的二次备份也放在原备份根目录，避免清理解压目录时丢失。
+$restorePaths = @($game, $backup, [IO.Path]::GetDirectoryName($backup)) | ForEach-Object { $_.Replace("'", "''") }
+Write-Host ("请用 SMAPI 启动验证。回滚预览命令：./scripts/Restore-Mods.ps1 -GamePath '{0}' -BackupPath '{1}' -BackupRoot '{2}' -WhatIf" -f $restorePaths)
