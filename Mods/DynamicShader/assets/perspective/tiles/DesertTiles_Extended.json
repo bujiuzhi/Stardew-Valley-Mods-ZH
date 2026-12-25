@@ -1,0 +1,19 @@
+{
+ "family": "DesertTiles_Extended",
+ "columns": 3,
+ "rows": 11,
+ "legend": "offsets[row*columns+col]: -128 unknown, -127 empty tile, -1 flat, -2 tileable, n>=0 rows down to the ground row",
+ "offsets": [
+  1,0,1,
+  1,2,0,
+  0,1,-1,
+  1,0,1,
+  0,0,0,
+  -4,-4,-4,
+  -6,-2,-6,
+  -6,-127,-6,
+  -6,-6,-6,
+  -6,-6,-6,
+  -6,-6,-6
+ ]
+}

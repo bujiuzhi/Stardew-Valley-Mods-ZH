@@ -1,0 +1,46 @@
+{
+	"Name": "WorldMap for Stardew Valley Expanded",
+	"Author": "N3cro_92",
+	"Description": "DaisyNiko's Earthy Worldmap for SVE",
+	"Version": "1.1.6",
+	"UniqueID": "N3cro_92.WorldMapSVE",
+	"MinimumApiVersion": "3.0.0",
+	"UpdateKeys": [ "Nexus:21788@SVE" ],
+	"ContentPackFor": {
+		"UniqueID": "Pathoschild.ContentPatcher"
+    },
+	"Dependencies": [
+		{
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "IsRequired": true
+    },
+		{
+		   "UniqueID": "FlashShifter.StardewValleyExpandedCP",
+		   "IsRequired": false
+		},
+		{
+			"UniqueID": "DaisyNiko.EarthyRecolour",
+			"IsRequired": false
+		},
+		{
+		   "UniqueID": "flashshifter.FrontierFarm",
+		   "IsRequired": false
+		},
+		{
+		   "UniqueID": "flashshifter.immersivefarm2remastered",
+		   "IsRequired": false
+		},
+		{
+		   "UniqueID": "flashshifter.GrampletonFields",
+		   "IsRequired": false
+		},
+		{
+		   "UniqueID": "flashshifter.GrandpasFarm",
+		   "IsRequired": false
+		},
+		{
+		   "UniqueID": "Bos.UIInterface",
+		   "IsRequired": false
+		}
+	]
+}

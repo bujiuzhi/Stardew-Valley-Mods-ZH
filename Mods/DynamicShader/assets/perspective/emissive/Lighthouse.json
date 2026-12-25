@@ -1,0 +1,13 @@
+{
+ "family": "Lighthouse",
+ "columns": 10,
+ "rows": 15,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "22": {"kind": "window", "lit": false, "rects": [[2, 0, 12, 14]], "votes": "1/1", "source": "codex", "mask": "0dff0fff0fff1fff1fff3ffd3fff6fff7fff7ffc7fe07f007c00400000000000", "art": ["f200f100f100e100e120c082c080908000400043001f00ff03ff3fffffffffff"]},
+  "23": {"kind": "window", "lit": false, "rects": [[0, 3, 13, 15]], "votes": "1/1", "source": "codex", "mask": "0000007f00ff007f02f705ff0fffd7bfffff7fdffffeeffefffe1ffe00000000", "art": ["ffc0fe80fd00fe80bd08fa00d0002840000000200000100000000000ffffffff"]},
+  "24": {"kind": "window", "lit": false, "rects": [[3, 0, 13, 14]], "votes": "1/1", "source": "codex", "mask": "c040e2c0e0c0f090f080f9a0ff90ff1adf7e7efe0eee01fe007e000600000000", "art": ["0024002a00240020004000400040000000008000f000fe00ff80fff8cffff1ff"]},
+  "63": {"kind": "window", "lit": false, "rects": [[4, 3, 10, 11]], "votes": "1/1", "source": "codex", "mask": "0000000000000108010803881ffc1ffc1ffc1ffc17fc1ffc1ffc1ff400000000", "art": ["fffeffffffffdef7def7def70000000040004000480040004000400840000000"]},
+  "113": {"kind": "window", "lit": false, "rects": [[6, 2, 9, 6]], "votes": "1/1", "source": "codex", "mask": "0000000000000bf00ff00fb00ff00ff008000000000000000000000000000000", "art": ["00000000ffff00000000004000000000000007e01ff8381c67e6dffbbffd3c3e"]}
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "name": "IslandSouthEast",
+ "width": 43,
+ "height": 60,
+ "objects": [
+  {"cols": [24, 26], "rows": [20, 22], "baseRow": 22, "kind": "structure", "name": "Ruined stone well"},
+  {"cols": [29, 33], "rows": [21, 24], "baseRow": 24, "kind": "structure", "check": [[31,21,1378],[33,21,871],[30,22,808],[33,22,811],[30,23,872],[33,23,1444],[30,24,904],[32,24,906]], "name": "Wrecked wooden boat"}
+ ]
+}

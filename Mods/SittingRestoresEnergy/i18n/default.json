@@ -1,0 +1,22 @@
+{
+    "DylanJames.Stamina.Config.Section.Gameplay": "Gameplay Settings",
+
+    "DylanJames.Stamina.Config.EnergyPerSecond.Name": "Energy Recovery",
+    "DylanJames.Stamina.Config.EnergyPerSecond.Tooltip": "How much energy is restored each interval while sitting.",
+
+    "DylanJames.Stamina.Config.TickRateSeconds.Name": "Recovery Rate (Seconds)",
+    "DylanJames.Stamina.Config.TickRateSeconds.Tooltip": "Seconds between each energy restoration while sitting.",
+
+    "DylanJames.Stamina.Config.MaxEnergyRecovery.Name": "Max Energy Recovery (Percentage)",
+    "DylanJames.Stamina.Config.MaxEnergyRecovery.Tooltip": "The maximum percentage of your total energy that can be restored by sitting.",
+
+    "DylanJames.Stamina.Config.Section.Location": "Location Settings",
+
+    "DylanJames.Stamina.Config.EnableIndoors.Name": "Enable Indoors",
+    "DylanJames.Stamina.Config.EnableIndoors.Tooltip": "Whether energy is restored while sitting indoors.",
+
+    "DylanJames.Stamina.Config.EnableOutdoors.Name": "Enable Outdoors",
+    "DylanJames.Stamina.Config.EnableOutdoors.Tooltip": "Whether energy is restored while sitting outdoors.",
+
+    "DylanJames.Stamina.Config.Note.Text": "This page is for nerds. Only edit these settings if you know what they mean and would like to balance the mod for yourself. If you make a mistake, click on the text that says 'Default' at the bottom of the screen."
+}

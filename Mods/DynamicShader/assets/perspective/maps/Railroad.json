@@ -1,0 +1,10 @@
+{
+ "name": "Railroad",
+ "width": 70,
+ "height": 62,
+ "objects": [
+  {"cols": [33, 50], "rows": [37, 42], "baseRow": 42, "loose": [[45,45,39,40],[38,40,40,40]], "roofLine": [[33.0, 39.5], [51.0, 39.5]], "roofRate": 0.5, "check": [[39,37,3737],[33,38,3825],[45,38,3838],[40,39,5030],[34,40,2835],[47,40,4028],[47,41,1205],[44,42,1177]], "name": "Long roofed railway platform structure"},
+  {"pattern": "z_extras:14,33", "at": [21, 11], "check": [[39,44,844],[38,45,1228],[37,46,1277],[35,47,1302],[45,47,925],[43,48,948],[42,49,972],[41,50,996]], "name": "Green-roofed house with chimney and attached shopfront"},
+  {"cols": [6, 21], "rows": [45, 56], "baseRow": 56, "loose": [[6,6,54,56],[21,21,54,56]], "roofLine": [[6.0, 51.75], [22.0, 51.75]], "roofRate": 0.75, "check": [[18,45,1698],[10,47,1380],[18,48,1413],[10,50,2910],[18,51,2976],[10,53,3060],[18,54,1563],[10,56,1605]], "name": "Bathhouse with glass roof and attached greenhouse wing"}
+ ]
+}

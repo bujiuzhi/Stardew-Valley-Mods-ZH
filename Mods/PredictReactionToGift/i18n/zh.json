@@ -1,0 +1,16 @@
+{
+  "GCMC.BasicSettings": "基础设置",
+  "GCMC.Enable": "启用",
+  "GCMC.Enable.Desc": "启用送礼反应预测。",
+  "GCMC.Distance": "显示距离",
+  "GCMC.Distance.Desc": "设置多远以内会显示村民的送礼反应。",
+  "GCMC.WaitingTime": "等待时间（秒）",
+  "GCMC.WaitingTime.Desc": "设置触发送礼反应时，村民会停留多久。",
+  "GCMC.RequireGiftLog": "需要送礼记录",
+  "GCMC.RequireGiftLog.Desc": "仅为已有送礼记录的礼物显示反应。",
+  "GCMC.UnknownBubble": "显示未知反应",
+  "GCMC.UnknownBubble.Desc": "启用“需要送礼记录”后，未送过的礼物会显示问号。",
+  "GCMC.Compatibility": "兼容性",
+  "GCMC.GiftWeekLimit": "每周赠礼上限",
+  "GCMC.GiftWeekLimit.Desc": "此项只影响预测显示，不会修改游戏的每周送礼上限。如果其他模组改变了上限，请填入改后的实际数值。"
+}

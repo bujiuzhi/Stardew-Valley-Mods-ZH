@@ -1,0 +1,12 @@
+{
+  "Name": "WorldMap for Ridgeside Village",
+   "Author": "N3cro_92",
+   "Description": "DaisyNiko's Earthy Worldmap for RSV",
+   "Version": "1.0.6",
+   "UniqueID": "N3cro_92.WorldMapRSV",
+   "MinimumApiVersion": "3.0.0",
+   "UpdateKeys": [ "Nexus:21792" ],
+   "ContentPackFor": {
+       "UniqueID": "Pathoschild.ContentPatcher"
+    },
+}

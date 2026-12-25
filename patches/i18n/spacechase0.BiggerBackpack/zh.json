@@ -1,8 +1,0 @@
-﻿{
-    // Translation provided by: <Tuzi/mondayrain>
-	SetBackpackSizeCommand: "设置玩家的背包大小。该数值必须是12的倍数",
-	Purchase: "购买 ({{cost}}g)",
-	BackpackUpgrade: "背包升级 -- 48格",
-	PremiumPack: "高级包",
-	BackpackCostName: "背包价格", BackpackCostTooltip: "在商店里购买此背包的价格。"
-}

@@ -1,0 +1,8 @@
+{
+ "name": "Custom_DinoIsland_South",
+ "width": 70,
+ "height": 135,
+ "objects": [
+  {"cols": [67, 68], "rows": [17, 18], "baseRow": 18, "kind": "structure", "check": [[67,17,4976],[68,17,4193],[67,18,299],[68,18,4294]], "name": "Small boat"}
+ ]
+}

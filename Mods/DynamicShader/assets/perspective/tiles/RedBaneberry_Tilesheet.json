@@ -1,0 +1,11 @@
+{
+ "family": "RedBaneberry_Tilesheet",
+ "columns": 5,
+ "rows": 3,
+ "legend": "offsets[row*columns+col]: -128 unknown, -127 empty tile, -1 flat, -2 tileable, n>=0 rows down to the ground row",
+ "offsets": [
+  -127,-127,-127,-127,-127,
+  -127,-127,-127,-127,-127,
+  -127,-127,-127,-127,-127
+ ]
+}

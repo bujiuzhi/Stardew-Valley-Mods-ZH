@@ -1,0 +1,8 @@
+{
+ "name": "IslandShrine",
+ "width": 48,
+ "height": 48,
+ "objects": [
+  {"cols": [23, 25], "rows": [19, 22], "baseRow": 22, "loose": [[23,23,19,20],[25,25,19,20],[23,23,20,22],[25,25,20,22]], "check": [[23,19,450],[25,19,452],[23,20,964],[25,20,967],[23,21,686],[25,21,689],[23,22,689],[25,22,688]], "name": "Stone shrine with a central doorway and front steps"}
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Custom_Countryside_ClaireHouse",
+ "width": 50,
+ "height": 40,
+ "objects": [
+  {"pattern": "z_extras:10,86", "at": [19, -77], "loose": [[34,35,10,11],[35,35,14,14],[35,35,15,15],[35,35,16,16]], "check": [[32,9,2164],[32,10,2189],[31,11,2213],[31,12,2238],[31,13,2263],[31,14,2288],[31,15,2313],[32,16,2339]], "name": "Yellow wooden house with red roof and chimney"}
+ ]
+}

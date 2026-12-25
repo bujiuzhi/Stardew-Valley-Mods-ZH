@@ -1,0 +1,13 @@
+{
+ "family": "SVE_Tilesheet2",
+ "columns": 76,
+ "rows": 75,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "1024": {"kind": "window", "lit": false, "rects": [[7, 11, 10, 15]], "votes": "1/2", "source": "codex", "mask": "00000000000000000000000000000000000000000f800f800f800f800f800000", "art": ["000effe6ffd2ffa80000fffe217d001affc0000f001f100f1000100f101fff0f", "003f7faf002700030001ffe8ffe0ffe0ffe0ffef000300000000000700000000"]},
+  "1603": {"kind": "window", "lit": false, "rects": [[2, 9, 7, 15], [10, 9, 15, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000ffffffff7df97df97df97df97df9010101f9", "art": ["fffffffffdfbfdfb0000ffff00000000000082068206820682068206fefe8206", "810281028102ffffffffffffffffffff000082068206820682068206fefe8206"]},
+  "1608": {"kind": "window", "lit": false, "rects": [[2, 9, 7, 15], [10, 9, 15, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000007fff3fff27df67df67df67df67df6010201f", "art": ["e31fefdfffffffdfc001bfff80008000c000d820d820d820d820d8209fefd820", "001007d008103fff7fff7fff7fff3fff0000182018201820182018201fefd820"]},
+  "1679": {"kind": "window", "lit": false, "rects": [[2, 0, 7, 1], [10, 0, 15, 1]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000000", "art": ["8206820682068206fefc00000000810281028122810281228122000000000000"]},
+  "1684": {"kind": "window", "lit": false, "rects": [[2, 0, 7, 1], [10, 0, 15, 1]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000000", "art": ["18201820182018208fef0000800088108800880f081088108810801000000000"]}
+ }
+}

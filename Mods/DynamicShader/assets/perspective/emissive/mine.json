@@ -1,0 +1,14 @@
+{
+ "family": "mine",
+ "columns": 16,
+ "rows": 18,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "65": {"kind": "lamp", "lit": true, "rects": [[14, 14, 15, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000000000000000000000000000000000000000000000000c000", "art": ["0b7c027d00f83270780179cbf9e371f321f380e3c801ee0cff1cdf583ec0fd93"]},
+  "66": {"kind": "lamp", "lit": true, "rects": [[0, 14, 2, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000007", "art": ["1f003e013e833d06338e170c800080008000000308020c424cb4047304f801ff"]},
+  "81": {"kind": "lamp", "lit": true, "rects": [[14, 0, 15, 1]], "votes": "1/1", "source": "codex", "mask": "c000c00000000000000000000000000000000000000000000000000000000000", "art": ["ff91ef99c7992790c7100c00000010031807180f100f10cf11cd138a03000000"]},
+  "82": {"kind": "lamp", "lit": true, "rects": [[0, 0, 2, 1]], "votes": "1/1", "source": "codex", "mask": "0007000700000000000000000000000000000000000000000000000000000000", "art": ["e1ffe1efc1c701c813e703800340e180f000f000d000a060c040020002180618"]},
+  "97": {"kind": "lamp", "lit": true, "rects": [[6, 7, 9, 10]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000003c003c0038000000000000000000000", "art": ["00000000080885d8815c424c1dce1e1e7ffefffeffffe62943c0000000000004"]},
+  "113": {"kind": "lamp", "lit": true, "rects": [[6, 7, 9, 10]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000003c003c001c000000000000000000000", "art": ["0000000010101ba13a81324273b878787ffe7fffffff946703c2000000002000"]}
+ }
+}

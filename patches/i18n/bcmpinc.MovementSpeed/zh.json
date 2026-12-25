@@ -1,6 +1,0 @@
-{
-  "MovementSpeedMultiplierName": "移动速度倍率",
-  "MovementSpeedMultiplierTooltip": "将移动速度乘以此倍率。默认值 1.5 表示移动速度提高 50%。设为 1 可恢复原速。",
-  "ToolChargeDelayName": "工具蓄力时间",
-  "ToolChargeDelayTooltip": "锄头和喷壶每级蓄力耗时，单位为毫秒。原版为 600 毫秒，默认设为 400 毫秒。设为 600 可恢复原版蓄力时间。"
-}

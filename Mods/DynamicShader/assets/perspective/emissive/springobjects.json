@@ -1,0 +1,10 @@
+{
+ "family": "springobjects",
+ "columns": 24,
+ "rows": 39,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "735": {"kind": "lamp", "lit": true, "rects": [[7, 6, 9, 11]], "votes": "2/2", "source": "codex", "mask": "0000000000000000000000000380038003800380038003800000000000000000", "art": ["000003800280082007c00000038007c007c007c007c00ba00c6007c000000000"]},
+  "801": {"kind": "lamp", "lit": true, "rects": [[4, 2, 12, 8]], "votes": "1/2", "source": "codex", "mask": "00000000000007c00fe00fe00fe007c00fe00000000000000000000000000000", "art": ["0000000007c00fe01ff01ff00fe007c003800000000000000000010000000000"]}
+ }
+}

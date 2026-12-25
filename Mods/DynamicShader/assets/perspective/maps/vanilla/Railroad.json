@@ -1,0 +1,9 @@
+{
+ "name": "Railroad",
+ "width": 70,
+ "height": 62,
+ "objects": [
+  {"cols": [33, 50], "rows": [37, 42], "baseRow": 42, "roofLine": [[33.0, 39.5], [51.0, 39.5]], "roofRate": 0.5, "check": [[38,37,1107],[48,37,1107],[40,38,1132],[50,38,1133],[43,39,2260],[39,40,1202],[35,42,1177],[45,42,1177]], "name": "Long wooden railway shelter with red tiled roof"},
+  {"cols": [6, 21], "rows": [45, 56], "baseRow": 56, "roofLine": [[6.0, 51.75], [22.0, 51.75]], "roofRate": 0.75, "check": [[18,45,1338],[10,47,1380],[18,48,1413],[10,50,2910],[18,51,2976],[10,53,3060],[18,54,1563],[10,56,1605]], "name": "Bathhouse with glass roof and attached greenhouse wing"}
+ ]
+}

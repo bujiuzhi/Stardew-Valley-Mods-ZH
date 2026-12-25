@@ -1,0 +1,9 @@
+{
+ "family": "DesertTiles_Extended",
+ "columns": 3,
+ "rows": 11,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "10": {"kind": "lamp", "lit": true, "rects": [[7, 6, 9, 9]], "votes": "1/1", "source": "codex", "mask": "000000000000000000000000004001c001c00380000000000000000000000000", "art": ["22802ee330113fec3f8838403be03be03be03fe1bfc1be819d01c003f007ffff"]}
+ }
+}

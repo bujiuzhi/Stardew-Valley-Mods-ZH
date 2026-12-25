@@ -1,0 +1,8 @@
+{
+ "name": "Custom_MorrisProperty",
+ "width": 57,
+ "height": 40,
+ "objects": [
+  {"pattern": "MorrisModernHouse:1,1", "at": [22, 4], "check": [[32,5,114],[30,7,48],[33,9,77],[31,11,202],[29,13,125],[28,15,150],[29,17,354],[29,19,203]], "name": "Blue-roofed building with rooftop terrace and gray upper wall"}
+ ]
+}

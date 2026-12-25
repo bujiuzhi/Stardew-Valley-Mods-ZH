@@ -1,0 +1,11 @@
+{
+ "family": "FishingDerbyTiles",
+ "columns": 8,
+ "rows": 16,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "26": {"kind": "lamp", "lit": true, "rects": [[11, 3, 14, 6]], "votes": "1/1", "source": "codex", "mask": "00000000000000007c007c007c00000000000000000000000000000000000000", "art": ["10000000380138037c077c1f7c7f387f7c3f0018003d003f007f00fffeffffff"]},
+  "30": {"kind": "lamp", "lit": true, "rects": [[11, 3, 14, 6]], "votes": "1/1", "source": "codex", "mask": "00000000000000007c007c007c00000000000000000000000000000000000000", "art": ["10000000380138037c077c1f7c7f387f7c3f0018003d003f007f00ff00effedf"]},
+  "45": {"kind": "lamp", "lit": true, "rects": [[4, 5, 11, 11]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000007e007e00ff00ff007e007e00000000000000000", "art": ["000003c0042010080ff0018007e00ff00ff00ff00ff017e81bd80ff000000000"]}
+ }
+}

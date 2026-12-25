@@ -1,0 +1,8 @@
+{
+ "name": "Custom_Ridgeside_SummitFarm",
+ "width": 93,
+ "height": 80,
+ "objects": [
+  {"pattern": "zridgetiles:-1,9", "at": [11, 31], "check": [[15,40,644],[15,41,688],[15,42,732],[14,43,776],[13,44,250],[12,45,268],[11,46,286],[10,47,520]], "name": "Large wooden building with maroon roof, chimney and two front windows"}
+ ]
+}

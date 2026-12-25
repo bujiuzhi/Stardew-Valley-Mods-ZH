@@ -1,0 +1,14 @@
+{
+ "family": "GrampletonSuburbsTilesheet",
+ "columns": 20,
+ "rows": 30,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "171": {"kind": "window", "lit": false, "rects": [[9, 9, 15, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000007e007e007e007e007e000000", "art": ["00000000ffffffffffff001f0000000f000ffe0ffe0ffe0ffe0ffe00fe0f000f", "00000000ffffffffffff001f0000fe0f000f000f7e0f7e0f7e0f7e807e8f008f", "00000000fffefffcfffcfffcffe003ef000e000e7e0f7e0c7e0c7e087e0f000c"]},
+  "172": {"kind": "window", "lit": false, "rects": [[0, 9, 15, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000f8fcf8fcf8fcf8fcf8fc0000", "art": ["00000000ff83ffc7ffff00000000ffff0000f9fcf9fcf9fcf9fcf9fcf9fc0000", "00000000ff87ff07ffffffffffff000000000000f8fcf8fcf8fcf8fcf8fc0000"]},
+  "173": {"kind": "window", "lit": false, "rects": [[0, 9, 1, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000100010001000100010000", "art": ["00000000007f0000000000000000ffc0000000002d01000100010001ffc10000", "c000400047ff4fff4cbf4fff003fffff0fc00fc02fc10fc10fc10081ffc11fc0"]},
+  "191": {"kind": "window", "lit": false, "rects": [[9, 0, 15, 7]], "votes": "1/1", "source": "codex", "mask": "000000007e007e007e007e007e00000000000000000000000000000000000000", "art": ["000000037e007e007e007e037e0000000000000000000000ffff000000000000", "000f000f7e0f7e0f7e007e0f7e0f000f000f000f000f0010fffffffefffcfff0"]},
+  "192": {"kind": "window", "lit": false, "rects": [[0, 0, 15, 7]], "votes": "1/1", "source": "codex", "mask": "00000000f8fcf8fcf8fcf8fcf8fc000000000000000000000000000000000000", "art": ["00000000f8fcf8fcf8fcf8fcf8fc00000000000000000000fffffffffffffa3f", "00000000f8fcf8fcf8fcf8fcf8fc00003e1f000000000000fffffffffffffa3f", "00000000f8fcf8fcf8fcf8fcf8fc00003e1f00000000c000fffffffffffffa3f"]},
+  "193": {"kind": "window", "lit": false, "rects": [[0, 0, 1, 7]], "votes": "1/1", "source": "codex", "mask": "0000000000010001000100010001000000000000000000000000000000000000", "art": ["ffd8ffdb7fdb3fdb1fdb0fdb07db03d801db00db0060003f441f200f10070813", "ffd0ffd37fd33fd31fd30fd307d303d001d100d10060003f441f3c0f3c077c13", "0080008001c181c1c001e3c1f0c1f8c0fec0ff40ff80ffd0ffeffff0fff8fef8"]}
+ }
+}

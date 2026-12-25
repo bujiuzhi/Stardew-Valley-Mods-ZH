@@ -1,0 +1,9 @@
+{
+ "family": "fire",
+ "columns": 4,
+ "rows": 1,
+ "legend": "offsets[row*columns+col]: -128 unknown, -127 empty tile, -1 flat, -2 tileable, n>=0 rows down to the ground row",
+ "offsets": [
+  0,0,0,0
+ ]
+}

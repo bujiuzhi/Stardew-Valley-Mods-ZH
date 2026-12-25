@@ -1,0 +1,8 @@
+{
+ "name": "Custom_Ridgeside_RSVCableCar",
+ "width": 35,
+ "height": 30,
+ "objects": [
+  {"cols": [14, 26], "rows": [1, 10], "baseRow": 10, "loose": [[15,17,3,5],[15,16,9,10],[17,17,10,10]], "roofLine": [[14.25, 7.0], [18.0, 7.0], [18.25, 2.5], [22.0, 2.5], [22.25, 5.5], [26.75, 5.5]], "roofRate": 0.5, "check": [[21,1,540],[22,2,593],[24,3,646],[25,4,258],[14,6,170],[17,7,199],[24,8,232],[16,10,324]], "standBack": [[19, 21, 4, 10]], "name": "Cable car station with wooden roof and attached ticket booth"}
+ ]
+}

@@ -1,0 +1,100 @@
+{
+	"Format": "2.8.0",
+	
+	"Changes": [
+//SVE Worldmap
+		{
+      "Action": "EditImage",
+      "Target": "LooseSprites/map, LooseSprites/map_summer, LooseSprites/map_fall, LooseSprites/map_winter",
+      "FromFile": "assets/{{Season}}_SVE_WorldMap.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true,
+				"HasMod |contains=DaisyNiko.EarthyRecolour": true
+			},
+			"Update": "OnLocationChange"
+		},
+//Crimson Badlands
+		{
+      "Action": "EditImage",
+      "Target": "Mods/FlashShifter.StardewValleyExpandedCP/CrimsonBadlands",
+      "FromFile": "assets/CrimsonBadlands.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true
+			}
+		},
+//Highlands
+		{
+      "Action": "EditImage",
+      "Target": "Mods/FlashShifter.StardewValleyExpandedCP/{{Season}}_Highlands",
+      "FromFile": "assets/{{Season}}_Highlands_WorldMap.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true
+			},
+			"Update": "OnLocationChange"
+		},
+//Grumpleton Suburbs
+		{
+      "Action": "EditImage",
+      "Target": "Mods/FlashShifter.StardewValleyExpandedCP/{{Season}}_GrampletonSuburbs",
+      "FromFile": "assets/{{Season}}_GrampletonSuburbs_WorldMap.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true
+			},
+			"Update": "OnLocationChange"
+		},
+//Joja
+		{
+      "Action": "EditImage",
+      "Target": "LooseSprites/map, LooseSprites/map_summer, LooseSprites/map_fall, LooseSprites/map_winter",
+      "FromFile": "assets/{{Season}}_Joja_WorldMap.png",
+			"ToArea": { "X": 84, "Y": 14, "Width": 189, "Height": 117 },
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true,
+				"HasSeenEvent": "5553210"
+			},
+			"Update": "OnLocationChange"
+		},
+//Fablereef
+		{
+      "Action": "EditImage",
+      "Target": "Mods/FlashShifter.StardewValleyExpandedCP/FableReef",
+      "FromFile": "assets/FableReef.png",
+      "PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true
+			}
+		},
+//Maplayer
+		{
+      "Action": "EditImage",
+      "Target": "LooseSprites/map, LooseSprites/map_summer, LooseSprites/map_fall, LooseSprites/map_winter",
+      "FromFile": "assets/maplayer.png",
+			"FromArea": { "X": 208, "Y": 363, "Width": 40, "Height": 30 },
+			"ToArea": { "X": 208, "Y": 363, "Width": 40, "Height": 30 },
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true,
+				"HasMod |contains=DaisyNiko.EarthyInterface": true,
+				"HasMod |contains=Bos.UIInterface": false
+			}
+		},
+		{
+      "Action": "EditImage",
+      "Target": "LooseSprites/map, LooseSprites/map_summer, LooseSprites/map_fall, LooseSprites/map_winter",
+      "FromFile": "assets/maplayer.png",
+			"FromArea": { "X": 208, "Y": 363, "Width": 40, "Height": 30 },
+			"ToArea": { "X": 208, "Y": 363, "Width": 40, "Height": 30 },
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod |contains=FlashShifter.SVECode": true,
+				"HasMod |contains=DaisyNiko.EarthyInterface": false,
+				"HasMod |contains=Bos.UIInterface": true
+			}
+		}
+  ]
+}

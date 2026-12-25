@@ -1,0 +1,19 @@
+{
+ "family": "zridgetiles",
+ "columns": 19,
+ "rows": 31,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "111": {"kind": "window", "lit": false, "rects": [[4, 4, 12, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000005a009300920092000000db00920092000000db009200920", "art": ["000007f00ff8181c100c26ce26de26de27fe200e26de26de27fe200e26de26de"]},
+  "406": {"kind": "window", "lit": false, "rects": [[5, 7, 10, 13]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000002400000000002200240000000000000", "art": ["000000000000000000000000018007e01ff87ffeffffffffffffffffffffffff", "338cba44318cbb843b8cba5ca004810103500f700f700b3007600b5010082004"]},
+  "421": {"kind": "window", "lit": false, "rects": [[4, 15, 15, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000000000000000000000000000000000000000000001c303e10", "art": ["0000ffffffffffff0000888899999999999999999999555500000000ddb7bed7", "0000ffffffffffff000088889999999999999999999955550000000000000000"]},
+  "422": {"kind": "window", "lit": false, "rects": [[0, 15, 2, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000060004", "art": ["78007bff7bff7bff780078887888788878887888788879557800780079767a75", "780079ff79ff78ff780078887999799979997999799979557800780078007800"]},
+  "423": {"kind": "window", "lit": false, "rects": [[14, 1, 15, 10]], "votes": "1/1", "source": "codex", "mask": "0000c000c0004000c0000000c000c0004000c000000000000000000000000000", "art": ["103c103cd03cd03cd03cd03c103cd03cd03cd03c103c903c102cefbdffc3ffff"]},
+  "424": {"kind": "window", "lit": false, "rects": [[0, 1, 4, 10]], "votes": "1/1", "source": "codex", "mask": "0000001d0011001100110000001d001100110011000000000000000000000000", "art": ["60406240624e624e624e624e6242624e624e624e6240624f60401fbf7fff7fff"]},
+  "425": {"kind": "window", "lit": false, "rects": [[4, 4, 11, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000005a009300920092000000db00920092000000db009200920", "art": ["000007f00ff8181c100c26ce26de26de27fe200e26de26de27fe200e26de26de"]},
+  "426": {"kind": "window", "lit": false, "rects": [[11, 1, 15, 10]], "votes": "1/1", "source": "codex", "mask": "0000800098008800980000008000980088009800000000000000000000000000", "art": ["02060206da06da06da06da064206da06da06da060206f2060206fdf8fffefffe"]},
+  "427": {"kind": "window", "lit": false, "rects": [[0, 1, 2, 10]], "votes": "1/1", "source": "codex", "mask": "0000000300030002000300000003000300020003000000000000000000000000", "art": ["3c083c083c093c093c093c093c083c093c093c093c083c092c083df743ff7fff"]},
+  "440": {"kind": "window", "lit": false, "rects": [[4, 0, 15, 10]], "votes": "1/1", "source": "codex", "mask": "7f007f00ff80ffc0ffe0fff0fff0fff0fff0fff0000000000000000000000000", "art": ["00000004000440049004200440040004000400040000000000000000ffffffff"]},
+  "441": {"kind": "window", "lit": false, "rects": [[0, 0, 2, 10]], "votes": "1/1", "source": "codex", "mask": "0000000000000001000300030003000300030003000000000000000000000000", "art": ["7063706270607061706370637063706370637063706070635000510001ff83ff"]}
+ }
+}

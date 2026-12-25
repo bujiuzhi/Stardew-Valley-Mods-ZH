@@ -1,0 +1,11 @@
+{
+    //翻译提供:<留下您的姓名或nexus/discord用户名>
+    "errors": "StardewHack检测到以下错误: {{version}} ",
+    "footer": "请检查您的控制台或错误日志以获取进一步的说明。",
+    "fatal":  "程序将无法启动，除非这些错误被修复。",
+    "outdated-harmony": "SMAPI使用的是过时的Harmony版本",
+    "initialization-error": "无法初始化mod",
+    "failed-patch": "无法应用部分/所有修补程序",
+    "outdated-version": "StardewHack不支持此游戏版本",
+    "corrupted": "模组安装档案已损坏。",
+}

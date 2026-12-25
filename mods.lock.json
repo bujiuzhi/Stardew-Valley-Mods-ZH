@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "gameVersion": "1.6.15",
   "smapiVersion": "4.5.2",
   "mods": [
@@ -14,7 +14,21 @@
       "updateKeys": [
         "Nexus:11313"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "EnableMod",
+        "FishShop",
+        "SeedShop",
+        "SandyShop",
+        "IceCreamShop",
+        "AnimalShop",
+        "HospitalShop",
+        "CarpenterShop",
+        "SaloonShop",
+        "SmithShop"
+      ]
     },
     {
       "id": "Atesba.DisplayMonsterHealth",
@@ -30,6 +44,14 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Enable",
+        "ShowMaxHealth",
+        "ShowPercentage",
+        "HideOnFullHealth"
       ]
     },
     {
@@ -48,6 +70,22 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Trees",
+        "MushTrees",
+        "TileTrees",
+        "TileBushes",
+        "FruitTrees",
+        "Bushes",
+        "WinterLeaves",
+        "AltBush",
+        "BushFlowers",
+        "VPRFallColor",
+        "StarbluePinkTrees",
+        "StarblueWhiteTrees"
       ]
     },
     {
@@ -66,6 +104,12 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "MovementSpeedMultiplier",
+        "ToolChargeDelay"
       ]
     },
     {
@@ -82,7 +126,8 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "bcmpinc.WearMoreRings",
@@ -100,6 +145,12 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Rings",
+        "BonusTrinket"
       ]
     },
     {
@@ -116,6 +167,15 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ShowQuests",
+        "ShowHorse",
+        "ShowChildren",
+        "ShowFarmBuildings",
+        "ShowTravelingMerchant"
       ]
     },
     {
@@ -132,6 +192,18 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "AutoCastFishingRod",
+        "AutoHookFish",
+        "AutoPlayMiniGame",
+        "AutoClosePopup",
+        "AutoLootTreasure",
+        "AutoAttachBait",
+        "AutoAttachTackles",
+        "AlwaysPerfect"
       ]
     },
     {
@@ -150,6 +222,16 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "AccentColour",
+        "SpringDefault",
+        "SummerDefault",
+        "FallDefault",
+        "WinterDefault",
+        "RecolourCursors"
       ]
     },
     {
@@ -168,6 +250,15 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ChangeInteriorLighting",
+        "RecolourFarmHouseFurniture",
+        "RecolourWallsAndFloors",
+        "RecolourCoopAndBarnTiles",
+        "RecolourBathHouseTiles"
       ]
     },
     {
@@ -186,6 +277,17 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "enableGrass",
+        "enableDigSpot",
+        "enableFruitTrees",
+        "enableMiniMap",
+        "enableTownBuildings",
+        "treesVersion",
+        "winterTilledSoil"
       ]
     },
     {
@@ -204,6 +306,16 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "EnableArrows",
+        "ManualRecolourSelection",
+        "ManualInterfaceSelection",
+        "StarrySkyInterfaceDarkerFont",
+        "VibrantPastoralFallColour",
+        "StarblueValleyBluerGrass"
       ]
     },
     {
@@ -222,6 +334,14 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ShowExperienceBar",
+        "ShowExperienceGain",
+        "ShowHeartFills",
+        "ShowExtraItemInformation"
       ]
     },
     {
@@ -235,7 +355,8 @@
       "updateKeys": [
         "Nexus:1536"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository"
     },
     {
       "id": "dylanjames.sittingrestoresenergy",
@@ -251,6 +372,15 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "EnergyPerSecond",
+        "TickRateSeconds",
+        "MaxEnergyRecovery",
+        "EnableIndoors",
+        "EnableOutdoors"
       ]
     },
     {
@@ -269,6 +399,57 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Color Palette",
+        "Building Theme",
+        "Farmhouse Decor",
+        "Farmhouse Style",
+        "Farmhouse Material",
+        "Farmhouse Color",
+        "Barn",
+        "Big Barn",
+        "Deluxe Barn",
+        "Coop",
+        "Big Coop",
+        "Deluxe Coop",
+        "Log Cabin",
+        "Log Cabin Decor",
+        "Plank Cabin",
+        "Plank Cabin Decor",
+        "Stone Cabin",
+        "Stone Cabin Decor",
+        "Greenhouse",
+        "Gold Clock",
+        "Gold Clock Hand Recolor",
+        "Junimo Hut",
+        "Themed Junimo Hut",
+        "Desert Obelisk",
+        "Earth Obelisk",
+        "Island Obelisk",
+        "Water Obelisk",
+        "Mill",
+        "Shane Coop",
+        "Shed",
+        "Big Shed",
+        "Silo",
+        "Stable",
+        "Well",
+        "Slime Hutch",
+        "Wood Fence Recolor",
+        "Stone Fence Recolor",
+        "Iron Fence Recolor",
+        "Hardwood Fence Recolor",
+        "Shipping Bin Recolor",
+        "Mini Shipping Bin Recolor",
+        "Mailbox Recolor",
+        "Fish Pond Recolor",
+        "Fish Pond Seasons",
+        "Island Farmhouse",
+        "Farm Obelisk",
+        "Island Mailbox"
       ]
     },
     {
@@ -290,7 +471,9 @@
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "flashshifter.immersivefarm2remastered",
@@ -304,13 +487,35 @@
         "Nexus:3753@IF2R"
       ],
       "requires": [
-        "Pathoschild.ContentPatcher",
-        "FlashShifter.SVE-IF2R-FTM",
         "FlashShifter.StardewValleyExpandedCP",
+        "FlashShifter.SVE-IF2R-FTM",
         "Pathoschild.ContentPatcher"
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Mist_Effects",
+        "Farm_Sandbox_Layout",
+        "Farm_Light_Debris",
+        "Dirt_Crop_Field_1",
+        "Dirt_Crop_Field_2",
+        "Dirt_Crop_Field_3",
+        "Dirt_Crop_Field_4",
+        "Dirt_Crop_Field_5",
+        "Dirt_Crop_Field_6",
+        "Remove_Fences_In_Front_Of_Grandpas_Shed",
+        "Remove_Farm_Animal_Area_Fences",
+        "Remove_Fences_Left_Of_Crop_Field_1",
+        "Remove_Central_Cherry_Blossom_Tree_And_Water_Trough",
+        "Remove_Cherry_Blossom_Tree_From_Southeast_Hill",
+        "Remove_Fences_From_Backyard",
+        "Remove_Minecart_System",
+        "Remove_Objects_From_Greenhouse",
+        "Disable_IF2R_Greenhouse",
+        "Disable_Farm_Cave"
       ]
     },
     {
@@ -331,6 +536,41 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "WarpLocation",
+        "EnchantedGroveWarpX",
+        "EnchantedGroveWarpY",
+        "SeasonalEdits",
+        "ReplaceDefaultFences",
+        "ReplaceHardwoodFences",
+        "ImmersiveShadows",
+        "MistEffects",
+        "SVECommunityBundles",
+        "HardSVECommunityBundles",
+        "RetexturedFarmhouseKitchen",
+        "RemoveWineryDecorations",
+        "OriginalMinesEntrance",
+        "AlternativeCraftables",
+        "RemoveObjectsFromGrandpasShed",
+        "RemoveSouthernCactusesFromDesert",
+        "DisableSVEJojaMartShop",
+        "BalancedCrafting",
+        "HarderBuildingConstruction",
+        "StrongerMonsters",
+        "ChallengingMarshlands",
+        "ChallengingHighlandsCavern",
+        "ChallengingBadlands",
+        "LowMemoryBadlands",
+        "LowMemoryHighlands",
+        "OlderSophiaPortraits",
+        "VanillaSandyPortraits",
+        "MatureEvents",
+        "GaldoranGemMuseumMoveable",
+        "UseGaldoranThemeAllTimes",
+        "DisableGaldoranTheme"
       ]
     },
     {
@@ -346,7 +586,8 @@
       ],
       "requires": [
         "Esca.FarmTypeManager"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "FlashShifter.SVE-IF2R-FTM",
@@ -361,7 +602,8 @@
       ],
       "requires": [
         "Esca.FarmTypeManager"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "FlashShifter.SVECode",
@@ -377,7 +619,8 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Goldenrevolver.HorseOverhaul",
@@ -393,6 +636,18 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "requiresPatchedDll": true,
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ThinHorse",
+        "MovementSpeed",
+        "MaxMovementSpeedBonus",
+        "SaddleBag",
+        "Petting",
+        "Water",
+        "HorseHeater"
       ]
     },
     {
@@ -412,7 +667,8 @@
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "jeWel.MoreBooksCode",
@@ -430,7 +686,9 @@
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "JoXW.GiftTasteHelper",
@@ -446,7 +704,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Kana.WeatherWonders",
@@ -460,13 +720,61 @@
         "Nexus:23868"
       ],
       "requires": [
-        "leclair.cloudyskies",
         "Esca.FarmTypeManager",
+        "leclair.cloudyskies",
         "leclair.morenightlyevents",
         "Pathoschild.ContentPatcher"
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "AcidRain",
+        "AcidRainDamageCrops",
+        "Blizzard",
+        "BlizzardSlowdownPlayer",
+        "BlizzardDensity",
+        "Cloudy",
+        "Deluge",
+        "DelugeSpawnDebris",
+        "Drizzle",
+        "DryLightning",
+        "Hailstorm",
+        "HailstormDamagePlayer",
+        "Heatwave",
+        "HeatwaveMoreFireflies",
+        "HeatwaveDrainsStamina",
+        "HeatwaveDryWater",
+        "HeatwaveMusic",
+        "Mist",
+        "MistMusic",
+        "MuddyRain",
+        "MuddyRainFertilizeDirt",
+        "RainSnowMix",
+        "BloodMoon",
+        "BloodMoonSpawnMonsters",
+        "BloodMoonSkillDebuff",
+        "BloodMoonMusic",
+        "BloodMoonSoundEffect",
+        "BlueMoon",
+        "BlueMoonLuckBuff",
+        "BlueMoonMusic",
+        "BlueMoonSoundEffect",
+        "HarvestMoon",
+        "HarvestMoonBoostGrow",
+        "HarvestMoonSkillBuff",
+        "HarvestMoonMusic",
+        "HarvestMoonSoundEffect",
+        "Earthquake",
+        "ClockIcons",
+        "Wind",
+        "SnowStyle",
+        "FogColorOptions",
+        "Shaders",
+        "ScrollSpeedOptions",
+        "LayerOpacityOptions"
       ]
     },
     {
@@ -483,7 +791,8 @@
       "requires": [
         "Kana.WeatherWonders",
         "PeacefulEnd.CustomCompanions"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kana.WeatherWonders.DLL",
@@ -501,7 +810,8 @@
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kana.WeatherWonders.FTM",
@@ -515,9 +825,10 @@
         "Nexus:23868"
       ],
       "requires": [
-        "Kana.WeatherWonders",
-        "Esca.FarmTypeManager"
-      ]
+        "Esca.FarmTypeManager",
+        "Kana.WeatherWonders"
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.allaccessories",
@@ -532,7 +843,8 @@
       ],
       "requires": [
         "PeacefulEnd.FashionSense"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.allhairstyles",
@@ -547,7 +859,8 @@
       ],
       "requires": [
         "PeacefulEnd.FashionSense"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.allhats",
@@ -562,7 +875,8 @@
       ],
       "requires": [
         "PeacefulEnd.FashionSense"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.ClothesPack1",
@@ -577,7 +891,8 @@
       ],
       "requires": [
         "PeacefulEnd.FashionSense"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.ClothesPack2",
@@ -592,7 +907,8 @@
       ],
       "requires": [
         "PeacefulEnd.FashionSense"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Kyuya.FarmerBody",
@@ -607,7 +923,9 @@
       ],
       "requires": [
         "Pathoschild.ContentPatcher"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "leclair.cloudyskies",
@@ -623,7 +941,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "leclair.morenightlyevents",
@@ -639,7 +959,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Local.ChineseSettings",
@@ -651,7 +973,7 @@
       "requires": [
         "spacechase0.GenericModConfigMenu"
       ],
-      "localPack": "patches/local/ChineseSettings"
+      "sourceType": "repository"
     },
     {
       "id": "Local.FashionSenseHandMirrorZh",
@@ -661,10 +983,10 @@
       "sources": [],
       "updateKeys": [],
       "requires": [
-        "PeacefulEnd.FashionSense",
-        "Pathoschild.ContentPatcher"
+        "Pathoschild.ContentPatcher",
+        "PeacefulEnd.FashionSense"
       ],
-      "localPack": "patches/local/FashionSenseHandMirrorZh"
+      "sourceType": "repository"
     },
     {
       "id": "N3cro_92.WorldMapONLYSVE",
@@ -678,9 +1000,9 @@
         "Nexus:21788@OSVE"
       ],
       "requires": [
-        "Pathoschild.ContentPatcher",
         "Pathoschild.ContentPatcher"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "N3cro_92.WorldMapRSV",
@@ -695,7 +1017,8 @@
       ],
       "requires": [
         "Pathoschild.ContentPatcher"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "N3cro_92.WorldMapSVE",
@@ -709,9 +1032,9 @@
         "Nexus:21788@SVE"
       ],
       "requires": [
-        "Pathoschild.ContentPatcher",
         "Pathoschild.ContentPatcher"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "NCarigon.PassableCrops",
@@ -727,7 +1050,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Nook.DynamicShader",
@@ -743,7 +1068,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "not4bene.MagicScepter",
@@ -759,7 +1086,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Nyapu.Portraits",
@@ -774,7 +1103,8 @@
       ],
       "requires": [
         "Pathoschild.ContentPatcher"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Pathoschild.Automate",
@@ -790,6 +1120,13 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "Enabled",
+        "CollectTreeMoss",
+        "ChestsEnabledByDefault"
       ]
     },
     {
@@ -803,7 +1140,9 @@
       "updateKeys": [
         "Nexus:1915"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Pathoschild.DataLayers",
@@ -819,7 +1158,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "Pathoschild.FastAnimations",
@@ -835,6 +1176,43 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "DisableEatAndDrinkConfirmation",
+        "EatAndDrinkSpeed",
+        "FishingSpeed",
+        "HarvestSpeed",
+        "HoldUpItemSpeed",
+        "HorseFluteSpeed",
+        "MilkSpeed",
+        "MountOrDismountSpeed",
+        "ReadBookSpeed",
+        "ShearSpeed",
+        "UseSlingshotSpeed",
+        "ToolSwingSpeed",
+        "UseTotemSpeed",
+        "WeaponSwingSpeed",
+        "BreakGeodeSpeed",
+        "CasinoSlotsSpeed",
+        "FadeSpeed",
+        "FishingTextSpeed",
+        "FishingTreasureSpeed",
+        "ForgeSpeed",
+        "OpenChestSpeed",
+        "OpenDialogueBoxSpeed",
+        "PamBusSpeed",
+        "ParrotExpressSpeed",
+        "PrizeTicketMachineSpeed",
+        "TailorSpeed",
+        "TreeFallSpeed",
+        "WheelSpinSpeed",
+        "DialogueTypeSpeed",
+        "ShippingMenuTransitionSpeed",
+        "TitleMenuTransitionSpeed",
+        "LoadGameBlinkSpeed",
+        "Experimental_EventSpeed"
       ]
     },
     {
@@ -851,7 +1229,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "PeacefulEnd.CustomCompanions",
@@ -864,7 +1244,8 @@
       "updateKeys": [
         "Nexus:8626"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository"
     },
     {
       "id": "PeacefulEnd.DynamicReflections",
@@ -880,6 +1261,15 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "requiresPatchedDll": true,
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "AreWaterReflectionsEnabled",
+        "AreMirrorReflectionsEnabled",
+        "ArePuddleReflectionsEnabled",
+        "AreSkyReflectionsEnabled"
       ]
     },
     {
@@ -896,6 +1286,13 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "RequireHandMirrorInInventory",
+        "AllowMannequinAnimations",
+        "KeepHairWhenLoadingOutfits"
       ]
     },
     {
@@ -915,6 +1312,26 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ShowVillagersOnMap",
+        "ProgressiveStory",
+        "RepeatCableCarCutscene",
+        "EnableOtherNPCsInCableCar",
+        "EnableRidgesideMusic",
+        "RSVNPCSAttendFestivals",
+        "ExpandedFestivalMaps",
+        "EasyIntroduction",
+        "EnableBetterBusStop",
+        "PoleAtBackwoods",
+        "SeasonalRSVMap",
+        "EnableTouristNPCs",
+        "ShowRSVCustomMap",
+        "OddJobsWateringPrice",
+        "OddJobsFencePrice",
+        "OddJobsPetPrice"
       ]
     },
     {
@@ -929,12 +1346,13 @@
         "Nexus:-1"
       ],
       "requires": [
-        "spacechase0.SpaceCore",
-        "PeacefulEnd.CustomCompanions"
+        "PeacefulEnd.CustomCompanions",
+        "spacechase0.SpaceCore"
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Rafseazz.RSVCP",
@@ -948,14 +1366,15 @@
         "Nexus:7286"
       ],
       "requires": [
-        "Rafseazz.RidgesideVillage",
+        "Pathoschild.ContentPatcher",
         "PeacefulEnd.CustomCompanions",
-        "spacechase0.SpaceCore",
-        "Pathoschild.ContentPatcher"
+        "Rafseazz.RidgesideVillage",
+        "spacechase0.SpaceCore"
       ],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Rafseazz.RSVFTM",
@@ -970,7 +1389,8 @@
       ],
       "requires": [
         "Esca.FarmTypeManager"
-      ]
+      ],
+      "sourceType": "repository"
     },
     {
       "id": "Rakiin.AutomaticGates",
@@ -983,7 +1403,15 @@
       "updateKeys": [
         "Nexus:3109"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository",
+      "requiresPatchedDll": true,
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "GateDelay",
+        "HideOverlayScroll",
+        "DelayIncrement"
+      ]
     },
     {
       "id": "shekurika.WaterFish",
@@ -996,7 +1424,15 @@
       "updateKeys": [
         "Nexus:8897"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "DrawFishShadows",
+        "TrashOutside",
+        "TrashFarm",
+        "ShowTreasure"
+      ]
     },
     {
       "id": "SkullCavernElevator",
@@ -1009,7 +1445,16 @@
       "updateKeys": [
         "Nexus:963"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository",
+      "requiresPatchedDll": true,
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "ElevatorStep",
+        "Difficulty",
+        "FirstLevelElevatorActive",
+        "ElevatorCostPerStep"
+      ]
     },
     {
       "id": "spacechase0.BiggerBackpack",
@@ -1028,6 +1473,11 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "BackpackCost"
       ]
     },
     {
@@ -1044,7 +1494,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "spacechase0.SpaceCore",
@@ -1060,7 +1512,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "thespbgamer.ZoomLevel",
@@ -1079,7 +1533,9 @@
       "requires": [],
       "chinese": [
         "zh.json"
-      ]
+      ],
+      "sourceType": "repository",
+      "configPolicy": "personal"
     },
     {
       "id": "YunHikari.PredictReactionToGift",
@@ -1095,6 +1551,16 @@
       "requires": [],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "enable",
+        "distance",
+        "waitingTime",
+        "requireGiftLog",
+        "unknownBubble",
+        "compatibility_giftWeekLimit"
       ]
     },
     {
@@ -1113,6 +1579,20 @@
       ],
       "chinese": [
         "zh.json"
+      ],
+      "sourceType": "repository",
+      "configPolicy": "merge",
+      "mergeKeys": [
+        "MaxCordiality",
+        "CordialityDailyChanges",
+        "GiftCordialityChanges_Love",
+        "GiftCordialityChanges_Like",
+        "GiftCordialityChanges_Neutral",
+        "GiftCordialityChanges_Dislike",
+        "GiftCordialityChanges_Hate",
+        "ProbabilityOfAdditionalGifts_After8Heart",
+        "BirthdayReturnGift",
+        "bubbleDisplay"
       ]
     },
     {
@@ -1126,7 +1606,8 @@
       "updateKeys": [
         "Nexus:29793"
       ],
-      "requires": []
+      "requires": [],
+      "sourceType": "repository"
     }
   ],
   "retiredIds": [

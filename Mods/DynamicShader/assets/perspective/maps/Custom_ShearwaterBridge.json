@@ -1,0 +1,8 @@
+{
+ "name": "Custom_ShearwaterBridge",
+ "width": 60,
+ "height": 40,
+ "objects": [
+  {"cols": [15, 44], "rows": [19, 26], "baseRow": 26, "kind": "flat", "check": [[25,19,3012],[17,20,2],[28,22,1834],[19,23,5342],[39,23,4972],[30,24,3368],[21,25,3409],[42,25,1869]], "name": "Stone bridge with railings and three supporting piers"}
+ ]
+}

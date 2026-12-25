@@ -1,0 +1,7 @@
+{
+  "EnergyPerSecond": 1,
+  "TickRateSeconds": 1,
+  "MaxEnergyRecovery": 100,
+  "EnableIndoors": true,
+  "EnableOutdoors": true
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Custom_ForestWest",
+ "width": 156,
+ "height": 156,
+ "objects": [
+  {"cols": [54, 64], "rows": [10, 18], "baseRow": 18, "loose": [[54,54,18,18],[59,59,18,18]], "roofLine": [[55.0, 14.0], [62.0, 14.0], [62.25, 16.0], [65.0, 16.0]], "roofRate": 0.5, "check": [[60,10,4538],[61,11,4878],[62,12,5218],[64,13,5561],[54,15,4790],[56,16,6548],[57,17,6888],[58,18,5734]], "name": "Large overgrown house with a right-side extension"}
+ ]
+}

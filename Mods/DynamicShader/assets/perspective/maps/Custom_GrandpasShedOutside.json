@@ -1,0 +1,8 @@
+{
+ "name": "Custom_GrandpasShedOutside",
+ "width": 50,
+ "height": 30,
+ "objects": [
+  {"pattern": "z_extras:0,95", "at": [18, -89], "check": [[24,6,2433],[18,8,2480],[22,9,2455],[26,10,2484],[19,12,2527],[23,13,2556],[27,14,2585],[21,16,2853]], "name": "Large wooden shed with a red roof"}
+ ]
+}

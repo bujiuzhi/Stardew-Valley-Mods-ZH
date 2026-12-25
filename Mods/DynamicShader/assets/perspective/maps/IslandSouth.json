@@ -1,0 +1,8 @@
+{
+ "name": "IslandSouth",
+ "width": 43,
+ "height": 60,
+ "objects": [
+  {"cols": [17, 17], "rows": [21, 22], "baseRow": 22, "kind": "structure", "check": [[17,21,682],[17,22,714]], "name": "Rusty ground-mounted machine"}
+ ]
+}

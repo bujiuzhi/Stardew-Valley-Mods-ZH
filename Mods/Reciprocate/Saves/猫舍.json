@@ -1,0 +1,19 @@
+{
+  "cordialityList": [
+    {
+      "farmer": "猫猫",
+      "npc": "Haley",
+      "point": 0.0
+    },
+    {
+      "farmer": "猫猫",
+      "npc": "Sophia",
+      "point": 0.0
+    },
+    {
+      "farmer": "猫猫",
+      "npc": "Abigail",
+      "point": 0.0
+    }
+  ]
+}

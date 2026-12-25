@@ -1,0 +1,15 @@
+{
+  "EntryDll": "ChineseSettings.dll",
+  "Version": "1.0.0",
+  "Name": "模组设置简中补丁",
+  "MinimumApiVersion": "4.5.2",
+  "Description": "补齐通用模组配置菜单的简体中文显示名称、提示及选项。",
+  "Dependencies": [
+    {
+      "MinimumVersion": "1.16.0",
+      "UniqueID": "spacechase0.GenericModConfigMenu"
+    }
+  ],
+  "UniqueID": "Local.ChineseSettings",
+  "Author": "Local"
+}

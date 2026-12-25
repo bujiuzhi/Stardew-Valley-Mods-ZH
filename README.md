@@ -1,51 +1,57 @@
-# 星露谷物语简中模组维护项目
+# 星露谷物语简中模组 · 私用快照
 
-适用环境为 Windows、星露谷物语 1.6.15、SMAPI 4.5.2。朋友需要自己的游戏和此私有仓库的读取权限。模组原包按清单从作者发布页下载。
+Windows · 星露谷物语 **1.6.15** · SMAPI **4.5.2** · PowerShell **7.2+**
 
-## 首次安装用的 AI 提示词
+[Mods](Mods) 已包含全部 71 个组件（含 SMAPI 自带的两个组件）、44 份中文语言表、实装 DLL 和 44 份配置。无需另下模组、打汉化补丁或携带本机备份。[查看模组清单](docs/模组清单.md)
 
-把下面整段复制给你电脑上的 AI。
+**隐私与存档**　快照包含 Mods 内的玩家数据，仓库读者可以查看。游戏主存档不在其中。换机继续原农场前，请先确认云同步或单独备份 `%APPDATA%\StardewValley\Saves`。
 
-```text
-请在我的 Windows 电脑上首次安装这套星露谷简中模组。
-仓库地址是 https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git 。
+## 新电脑首次安装
 
-用 PowerShell 7 和 Git 命令克隆仓库。读取 README.md、mods.lock.json 和 VALIDATION.md，记录当前提交。确认游戏路径、游戏版本和 SMAPI 版本。缺少 SMAPI 时从官方渠道安装清单要求的版本；遇到版本不符时先报告。
-
-按 mods.lock.json 的来源下载指定版本，在临时 Mods 目录解压。来自同一个原包的组件一起保留。复制 patches/local 中的本地补丁，再执行：
-pwsh -NoProfile -File ./scripts/Test-Mods.ps1 -ModsPath <临时Mods目录> -ApplyChinese
-
-检查通过后，备份已有 Mods 和存档，再安装验证过的模组。用 SMAPI 启动游戏，检查是否有缺少前置、跳过模组或启动异常。新建临时标准农场验证地图、中文设置和关键功能。请报告实际安装的提交、通过的测试、未验证项和备份位置。若下载需要我登录或验证码，请停在对应步骤让我处理。
-```
-
-## 日常更新用的 AI 提示词
-
-已有安装时，复制下面这段。
-
-```text
-请更新我已安装的星露谷简中模组。目标仓库是 https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git 。
-
-找到本地克隆和游戏目录。检查 Git 状态，记录当前提交。工作区干净时用 git pull --ff-only。若有本地改动或分支分叉，先报告，保留我的改动。比较更新前后的 mods.lock.json，列出新增、升级、移除和替换的模组。
-
-从作者发布页下载变更涉及的指定版本，在临时 Mods 目录准备完整的新状态。按 README 应用本地补丁和简中语言文件，运行 scripts/Test-Mods.ps1 做版本与前置验证。备份现有 Mods 和存档。把已移除的旧模组移出启用目录，按整个模组目录更新，避免混用新旧文件。个人设置仅在确认与新版兼容后迁移。
-
-用 SMAPI 启动，检查日志和本次变更，并在临时存档实测。失败时恢复本轮的模组备份。向我报告更新前后的提交、实测结果、未验证项及备份位置。
-```
-
-## 仓库结构
-
-| 路径 | 用途 |
-| --- | --- |
-| `README.md` | 首次安装和日常更新的可复制提示词 |
-| [mods.lock.json](mods.lock.json) | 模组 ID、锁定版本、作者发布入口、前置与已替换组件 |
-| [patches/i18n](patches/i18n) | 按模组 ID 保存的简中语言文件 |
-| [patches/local](patches/local) | 随项目提供的本地补丁 |
-| [scripts/Test-Mods.ps1](scripts/Test-Mods.ps1) | 检查版本、前置、重复 ID 和语言文件 |
-| [prompts](prompts) | 朋友端的详细流程和维护端提示词 |
-| [VALIDATION.md](VALIDATION.md) | 当前快照的实测范围与待验证事项 |
-
-在仓库根目录运行下面的命令，路径替换成准备好的临时 Mods 目录。省略 `-ApplyChinese` 时只检查。加上该参数时，脚本会先校验组件、版本和前置，再复制并校验简中语言文件。
+1. 安装匹配版本的游戏，启动一次，选择简体中文后退出。下载并解压 [SMAPI 4.5.2](https://github.com/Pathoschild/SMAPI/releases/tag/4.5.2)，运行 `install on Windows.bat`，选择对应游戏目录。使用 Steam 时，将安装器输出的整行启动参数复制到游戏属性的「启动选项」。
+2. 如果还没有 [Git](https://git-scm.com/install/windows) 和 [PowerShell 7](https://learn.microsoft.com/zh-cn/powershell/scripting/install/install-powershell-on-windows)，可用下面的命令安装，完成后重新打开 PowerShell 7。
 
 ```powershell
-pwsh -NoProfile -File ./scripts/Test-Mods.ps1 -ModsPath 'D:\BeforeInstall\Mods' -ApplyChinese
+winget install --id Git.Git -e
+winget install --id Microsoft.PowerShell -e
 ```
+
+3. 退出游戏和 SMAPI。在游戏目录以外的短路径（例如 `D:\Games`）执行下列命令。按提示登录有仓库读取权限的 GitHub 账号。远程需已包含本次快照。
+
+```powershell
+git clone https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git &&
+    Set-Location Stardew-Valley-Mods-ZH &&
+    pwsh -NoProfile -File ./scripts/Install-Mods.ps1 -Mode Install
+```
+
+4. 脚本会检查版本、复制并校验文件、备份已有环境，再切换目录。启动 SMAPI，确认日志没有跳过模组，用临时标准农场验证沉浸式农场 2、中文设置和道具。不要直接打开旧地图存档。[验证范围](VALIDATION.md)
+
+找不到游戏或有多个安装时，在安装命令末尾加 `-GamePath 'E:\steam\steamapps\common\Stardew Valley'`，替换为实际位置。只想演练时加 `-StageOnly`，不会切换目录。
+
+## 已安装后的更新
+
+**Install 会用仓库副本替换整个 Mods。** 已有本机进度时请用 Update。退出游戏，在仓库根目录运行以下命令。工作区有修改时先处理，拉取失败就停止。
+
+```powershell
+if (git status --porcelain) { throw '工作区有修改，请先检查。' }
+git pull --ff-only && pwsh -NoProfile -File ./scripts/Install-Mods.ps1 -Mode Update
+```
+
+更新保留本机进度和已改动的设置。若配置不兼容，先查看报错字段。确定接受该组件的仓库配置后再加 `-ResetConfigFor '组件ID'`。哈希不一致时检查 Git 差异与安全软件隔离记录，不要刷新索引掩盖错误。
+
+## 回滚与清理
+
+每次切换前自动备份已有 Mods、安装基准及存在的主存档。恢复指定备份只替换 Mods 和配置基准，**不会恢复或覆盖主存档**。使用安装输出的实际路径。
+
+```powershell
+./scripts/Restore-Mods.ps1 -List
+./scripts/Restore-Mods.ps1 -BackupPath '备份目录' -WhatIf
+```
+
+确认后去掉 `-WhatIf` 执行恢复。若只想释放空间，使用 `-BackupPath '备份目录' -CleanPrevious -WhatIf` 预览重复旧目录，去掉 `-WhatIf` 后还需确认。只清理与备份完全一致的旧副本，保留备份。
+
+## 给本机 AI 的安装提示词
+
+> 请按照 https://github.com/bujiuzhi/Stardew-Valley-Mods-ZH.git 的 README 还原我的私人模组环境。检查本地改动、游戏和 SMAPI 版本。新机用 Install，已有进度用 Update。遇到认证、配置冲突或版本不符时暂停并说明原因。只用临时标准农场验证，报告实际提交、测试范围和备份路径。不要修改正式存档或提交 Git。
+
+[维护与同步](prompts/维护端.md) · [汉化与配置](docs/汉化维护.md) · [变更记录](CHANGELOG.md) · [Pathoschild 许可](docs/Pathoschild-LICENSE.txt)

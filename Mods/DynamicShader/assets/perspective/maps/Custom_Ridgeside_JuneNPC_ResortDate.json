@@ -1,0 +1,8 @@
+{
+ "name": "Custom_Ridgeside_JuneNPC_ResortDate",
+ "width": 43,
+ "height": 60,
+ "objects": [
+  {"cols": [17, 20], "rows": [25, 27], "baseRow": 27, "kind": "structure", "check": [[17,25,873],[19,25,876],[20,25,878],[18,26,2200],[19,26,1927],[17,27,172],[18,27,888],[20,27,173]], "name": "Outdoor dining table with two chairs"}
+ ]
+}

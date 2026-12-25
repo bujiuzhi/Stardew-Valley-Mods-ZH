@@ -1,0 +1,9 @@
+{
+ "name": "Custom_Ridgeside_EmberNight",
+ "width": 80,
+ "height": 80,
+ "objects": [
+  {"cols": [53, 59], "rows": [7, 17], "baseRow": 17, "roofLine": [[53.0, 13.0], [56.5, 11.5], [60.0, 13.0]], "roofRate": 1.0, "check": [[57,7,1032],[59,8,1096],[55,10,1734],[57,11,1823],[59,12,1887],[54,14,3281],[57,15,1539],[59,16,1630]], "name": "Large red-roofed timber house with chimney"},
+  {"cols": [51, 52], "rows": [9, 14], "baseRow": 14, "loose": [[51,51,13,14],[52,52,14,14]], "roofLine": [[51.0, 12.5], [53.0, 12.5]], "roofRate": 0.5, "check": [[51,9,1710],[51,10,1797],[52,10,1799],[52,11,3104],[51,12,3196],[51,13,3556],[52,13,1441],[52,14,1990]], "name": "Small wooden structure with purple roof and orange front"}
+ ]
+}

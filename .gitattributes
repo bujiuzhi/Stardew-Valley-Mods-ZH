@@ -1,0 +1,2 @@
+/Mods/** -text -filter -ident -working-tree-encoding
+/SHA256SUMS text eol=lf

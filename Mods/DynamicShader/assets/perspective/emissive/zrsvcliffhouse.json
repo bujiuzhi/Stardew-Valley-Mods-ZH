@@ -1,0 +1,10 @@
+{
+ "family": "zrsvcliffhouse",
+ "columns": 14,
+ "rows": 16,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "60": {"kind": "window", "lit": false, "rects": [[2, 1, 15, 15]], "votes": "1/1", "source": "codex", "mask": "0810fffefffefffefffefffefffefffefffefffefffefffefffe80028002fffe", "art": ["f7ef00010ffd0cf90c71047104610061002100210001000100017ffd7ffd0001", "00010ffd0cf90c71047104610061002100210001000100017ffd7ffd0001ffff"]},
+  "67": {"kind": "window", "lit": false, "rects": [[2, 1, 15, 15]], "votes": "1/1", "source": "codex", "mask": "0810fffefffefffefffefffefffefffefffefffefffefffefffe80028002fffe", "art": ["f7ef00010ffd0cf90c71047104610061002100210001000100017ffd7ffd0001", "00010ffd0cf90c71047104610061002100210001000100017ffd7ffd0001ffff"]}
+ }
+}

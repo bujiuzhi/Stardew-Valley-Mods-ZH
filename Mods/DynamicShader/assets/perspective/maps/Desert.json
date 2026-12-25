@@ -1,0 +1,9 @@
+{
+ "name": "Desert",
+ "width": 60,
+ "height": 156,
+ "objects": [
+  {"pattern": "DesertTiles:0,12", "at": [17, -8], "loose": [[17,17,4,5],[24,24,4,5],[17,17,14,14],[17,18,14,14]], "check": [[22,4,198],[21,6,229],[24,7,248],[18,9,274],[21,10,586],[23,11,311],[17,13,337],[19,14,355]], "name": "Purple two-tier desert shop with blue roof pools"},
+  {"cols": [26, 26], "rows": [21, 23], "baseRow": 23, "kind": "structure", "check": [[26,21,343],[26,22,375],[26,23,221]], "name": "Large green bus stop sign"}
+ ]
+}

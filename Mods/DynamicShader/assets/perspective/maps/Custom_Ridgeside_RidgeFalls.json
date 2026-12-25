@@ -1,0 +1,8 @@
+{
+ "name": "Custom_Ridgeside_RidgeFalls",
+ "width": 80,
+ "height": 61,
+ "objects": [
+  {"cols": [75, 79], "rows": [31, 35], "baseRow": 35, "kind": "flat", "check": [[75,31,941],[77,31,943],[79,31,947],[76,34,974],[78,34,978],[75,35,1005],[77,35,1007],[79,35,1011]], "name": "Stone bridge"}
+ ]
+}

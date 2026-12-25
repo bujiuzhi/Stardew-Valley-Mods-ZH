@@ -1,0 +1,15 @@
+{
+ "name": "Custom_GrampletonSuburbs",
+ "width": 65,
+ "height": 38,
+ "objects": [
+  {"pattern": "GrampletonSuburbsTilesheet:0,21", "at": [0, -20], "check": [[1,1,701],[1,2,2408],[1,3,2428],[1,4,482],[1,5,502],[1,6,522],[1,7,542],[1,8,562]], "name": "Partially visible house with purple roof and teal front wall"},
+  {"cols": [22, 38], "rows": [1, 16], "baseRow": 16, "loose": [[38,38,13,15],[38,38,15,16]], "roofLine": [[22.0, 11.5], [28.75, 11.5], [33.25, 7.25], [37.75, 11.5], [38.0, 11.5]], "roofRate": 0.75, "check": [[37,1,1064],[36,3,405],[34,5,114],[31,7,151],[29,9,378],[26,11,226],[24,13,264],[29,15,309]], "name": "Yellow house with attached garage, chimney and front gable"},
+  {"cols": [51, 53], "rows": [15, 20], "baseRow": 20, "roofLine": [[51.0, 17.0], [54.0, 17.0]], "roofRate": 0.5, "check": [[52,15,200],[51,16,224],[53,16,226],[52,17,250],[52,18,250],[51,19,422],[53,19,426],[52,20,2413]], "name": "Left stone silo with red roof"},
+  {"cols": [56, 58], "rows": [15, 20], "baseRow": 20, "roofLine": [[56.0, 17.0], [59.0, 17.0]], "roofRate": 0.5, "check": [[57,15,200],[56,16,224],[58,16,226],[57,17,250],[57,18,250],[56,19,422],[58,19,426],[57,20,2412]], "name": "Middle stone silo with red roof"},
+  {"cols": [61, 63], "rows": [15, 20], "baseRow": 20, "roofLine": [[61.0, 17.0], [64.0, 17.0]], "roofRate": 0.5, "check": [[62,15,200],[61,16,224],[63,16,226],[62,17,250],[62,18,250],[61,19,422],[63,19,426],[62,20,2413]], "name": "Right stone silo with red roof"},
+  {"cols": [7, 11], "rows": [24, 27], "baseRow": 27, "kind": "flat", "check": [[7,24,941],[9,24,943],[11,24,950],[8,26,974],[10,26,981],[7,27,1005],[9,27,1142],[11,27,1014]], "name": "Stone bridge"},
+  {"cols": [17, 26], "rows": [33, 37], "baseRow": 37, "roofLine": [[18.0, 38.0], [21.25, 36.5], [25.0, 38.0]], "roofRate": 1.0, "check": [[20,33,679],[26,33,689],[22,34,1059],[18,35,1202],[25,35,1210],[21,36,1258],[17,37,1648],[23,37,1152]], "name": "Blue-roofed house with stone chimney"},
+  {"pattern": "GrampletonSuburbsTilesheet:3,26", "at": [48, 8], "check": [[54,34,527],[60,34,533],[54,35,547],[60,35,553],[54,36,2532],[60,36,749],[54,37,2554],[60,37,2560]], "name": "Large orange-tiled roof building with chimney"}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "family": "outdoorsTileSheet2",
+ "columns": 16,
+ "rows": 70,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "174": {"kind": "window", "lit": false, "rects": [[5, 10, 12, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000008001ff01ff01ff01ff01ff01ff0", "art": ["e1c7c0038001000000000800090801000000010000000fe00f204fe00ee04fe0", "e1c7c0038001000000000800090801000000010000000fe00fe04fe00fe04fe0", "f3ffe1e7c003800180010800090801000000010000000fe00fe04fe00fe04fe0"]},
+  "190": {"kind": "window", "lit": false, "rects": [[5, 0, 12, 3]], "votes": "1/1", "source": "codex", "mask": "1fe01fe01fe01fe0000000000000000000000000000000000000000000000000", "art": ["4f220fe08b624fe2800000020000000000203020300000200002000000000000", "4f220fe08b624fe2800000020000000000203020300000200000000000020002", "4fe20fe08fe24fe2800000020000000000203020300000200000000000020002", "4fe20fe08fe24fe2800000020000000000203020300000200000000000000000"]},
+  "297": {"kind": "window", "lit": true, "rects": [[1, 5, 10, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000198039c079e00000000079e079e079e079e079e", "art": ["e7fec801c000c000c000c198c39cc79ec79ec000c79ec79ec79e879ecf9f8fff"]},
+  "299": {"kind": "window", "lit": false, "rects": [[12, 2, 15, 6]], "votes": "1/1", "source": "codex", "mask": "000070007000f000f000e0000000000000000000000000000000000000000000", "art": ["04e006c00640066006400c401c40f08001800380ff00fe00fc00e804d00ee004"]}
+ }
+}

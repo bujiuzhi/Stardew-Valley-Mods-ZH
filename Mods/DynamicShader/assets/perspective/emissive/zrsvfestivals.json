@@ -1,0 +1,9 @@
+{
+ "family": "zrsvfestivals",
+ "columns": 19,
+ "rows": 50,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "45": {"kind": "lamp", "lit": true, "rects": [[6, 3, 9, 7]], "votes": "1/1", "source": "codex", "mask": "000000000000000001c001c001c0000000000000000000000000000000000000", "art": ["00007ffe400241c253e643e253e041c050024002580e41fa5ffe4fff7fff1fff"]}
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "name": "Custom_GrampletonSuburbsOutskirts",
+ "width": 55,
+ "height": 156,
+ "objects": [
+  {"cols": [26, 29], "rows": [4, 13], "baseRow": 13, "roofLine": [[26.0, 8.0], [27.75, 6.75], [29.5, 8.25]], "roofRate": 1.0, "check": [[28,4,723],[29,5,800],[26,7,2140],[27,8,1026],[28,9,1696],[29,10,1927],[26,12,1735],[27,13,1406]], "name": "Wooden treehouse with red roof, ladder and support posts"}
+ ]
+}

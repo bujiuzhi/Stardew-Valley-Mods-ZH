@@ -1,0 +1,13 @@
+{
+ "name": "Custom_Ridgeside_RSVCliff",
+ "width": 108,
+ "height": 40,
+ "objects": [
+  {"pattern": "zrsvcablecar:0,1", "at": [33, 10], "loose": [[41,41,19,20],[42,43,19,20]], "standBack": [[38,40,14,20]], "check": [[40,11,34],[44,12,64],[45,13,801],[33,15,389],[34,16,158],[37,17,187],[43,18,219],[34,20,622]], "name": "Wooden station building with a central green cabin and right-hand annex"},
+  {"cols": [42, 45], "rows": [12, 12], "baseRow": 18, "kind": "structure", "name": "Cable along the station beam, right of the cable car (joins the diagonal cable)"},
+  {"cols": [46, 57], "rows": [12, 19], "baseRow": 18, "kind": "structure", "check": [[53,12,1155],[51,13,1246],[47,14,67],[55,14,1343],[46,16,782],[53,17,387],[46,19,412],[54,19,824]], "name": "Diagonal cable of the cable car, standing in the plane of the station front"},
+  {"pattern": "zridgesidebuildings:30,19", "at": [14, 7], "loose": [[48,48,31,31]], "check": [[45,26,1570],[44,27,1656],[48,27,1661],[47,28,1336],[45,29,1396],[44,30,1457],[48,30,1461],[47,31,1522]], "name": "Red-roofed brick house"},
+  {"pattern": "zridgesidebuildings:0,56", "at": [42, -29], "check": [[42,27,3857],[43,27,3859],[42,28,3535],[43,28,3536],[42,29,3597],[43,29,3598]], "name": "Small green-roofed hut"},
+  {"cols": [76, 90], "rows": [31, 39], "baseRow": 39, "kind": "flat", "check": [[87,31,2956],[89,32,3051],[87,33,3142],[88,34,3236],[89,35,3330],[88,36,3422],[89,37,3516],[85,39,3698]], "name": "Diagonal suspension bridge"}
+ ]
+}

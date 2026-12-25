@@ -1,0 +1,15 @@
+{
+ "name": "Custom_Ridgeside_RidgesideVillage_Fashion",
+ "width": 50,
+ "height": 50,
+ "objects": [
+  {"cols": [18, 21], "rows": [0, 0], "baseRow": 0, "check": [[18,0,269],[19,0,269],[20,0,269],[21,0,384]], "name": "Partially visible wooden building at upper left"},
+  {"cols": [31, 35], "rows": [0, 0], "baseRow": 0, "check": [[35,0,2093]], "name": "Partially visible wooden building at upper center"},
+  {"pattern": "zridgesidebuildings:54,22", "at": [-16, -22], "check": [[42,0,1423],[43,1,1486],[44,2,1549],[45,3,1612],[38,5,1729],[39,6,1792],[40,7,1855],[41,8,1918]], "name": "White house with blue roof and chimney"},
+  {"cols": [16, 32], "rows": [11, 21], "baseRow": 21, "roofLine": [[16.0, 16.0], [23.0, 16.0], [24.5, 15.0], [26.0, 16.0], [33.0, 16.0]], "roofRate": 0.75, "check": [[25,11,2460],[26,12,2523],[27,13,2586],[28,14,2649],[29,15,2712],[30,16,11128],[32,17,2839],[20,21,3262]], "name": "Large wooden-roofed building with white front awnings"},
+  {"cols": [39, 49], "rows": [13, 20], "baseRow": 20, "roofLine": [[39.0, 16.5], [50.0, 16.5]], "roofRate": 0.5, "check": [[43,13,3125],[41,14,3185],[49,14,3193],[47,15,3789],[45,16,6812],[43,17,6932],[41,18,3433],[40,20,3556]], "name": "Shop with orange roof and attached sign"},
+  {"pattern": "zridgesidebuildings:5,36", "at": [1, -5], "loose": [[8,8,33,33]], "check": [[6,31,2238],[7,31,2239],[8,31,2782],[6,32,2300],[8,32,2302],[6,33,2362],[7,33,2363],[8,33,2364]], "name": "Small wooden hut with a blue-gray roof"},
+  {"cols": [23, 27], "rows": [34, 40], "baseRow": 40, "loose": [[27,27,38,39]], "roofLine": [[23.25, 37.0], [27.75, 37.0]], "roofRate": 0.5, "check": [[24,34,966],[23,35,1053],[27,35,1524],[26,36,1142],[25,37,1229],[24,38,746],[23,39,807],[27,39,811]], "name": "Small blue house with a green roof and right-side chimney"},
+  {"pattern": "zridgesidebuildings:49,44#2", "at": [-9, 5], "check": [[40,49,2778],[41,49,2779],[43,49,2781],[44,49,2782],[45,49,2783],[46,49,2784],[48,49,2786],[49,49,2787]], "name": "Building with gray roof and reddish trim"}
+ ]
+}

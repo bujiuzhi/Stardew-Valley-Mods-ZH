@@ -5,5 +5,16 @@
 .env.*
 /downloads/
 /staging/
-/Mods/
+/backups/
 /Saves/
+/Mods/**/.env
+/Mods/**/.env.*
+/Mods/**/*.pem
+/Mods/**/*.key
+/Mods/**/*.pfx
+/Mods/**/*.p12
+/Mods/**/desktop.ini
+/Mods/**/*.pdb
+/Mods/**/.sdv-settings.json
+/Mods/**/*.bak
+/Mods/**/*.tmp

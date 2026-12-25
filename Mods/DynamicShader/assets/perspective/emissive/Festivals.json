@@ -1,0 +1,19 @@
+{
+ "family": "Festivals",
+ "columns": 32,
+ "rows": 32,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "239": {"kind": "lamp", "lit": true, "rects": [[6, 4, 10, 11]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000380038003800380038003800000000000000000", "art": ["000003801018200c238c300c23846bbe6ffe6ffe6386638e682667c66006680e"]},
+  "258": {"kind": "lamp", "lit": true, "rects": [[7, 3, 10, 10]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000038007c007c003800000000000000000000000000000", "art": ["00000380044003800440038007c00fe007c0038000000000000005400aa00280"]},
+  "298": {"kind": "lamp", "lit": true, "rects": [[7, 3, 10, 9]], "votes": "1/1", "source": "codex", "mask": "00000000038007c007c007c007c007c003800380000000000000000000000000", "art": ["000000000000038003800380038003800380131010100fe00000000000000000"]},
+  "299": {"kind": "lamp", "lit": true, "rects": [[7, 3, 10, 9]], "votes": "1/1", "source": "codex", "mask": "000000000000038007c007c007c007c007c00380008000000000000000000000", "art": ["0000000000000000038003800380038003800380131010100fe0000000000000"]},
+  "782": {"kind": "window", "lit": false, "rects": [[12, 1, 15, 10]], "votes": "1/2", "source": "codex", "mask": "300078007800780078007800780000006000f000800080008000000000000000", "art": ["03d0021003d003d003d0001003d07bd001d0001001d051d001d0001000d0fed0"]},
+  "860": {"kind": "lamp", "lit": true, "rects": [[12, 7, 15, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000e000e000e000e000e0000000000000000000", "art": ["42847c78000000000800f0000080e0e0f0e0f0e0f0e0e8e018e0f0e000e000e0"]},
+  "863": {"kind": "lamp", "lit": true, "rects": [[0, 7, 3, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000700070007000700070000000000000000", "art": ["10a11f1e000000000010000f00000107070f070f070f07170718070f07000700"]},
+  "956": {"kind": "lamp", "lit": true, "rects": [[12, 7, 15, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000e000e000e000e000e0000000000000000000", "art": ["fefcfefc000000000800f0000080e0e0f0e0f0e0f0e0e8e018e0f0e000e000e0"]},
+  "959": {"kind": "lamp", "lit": true, "rects": [[0, 7, 3, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000700070007000700070000000000000000", "art": ["3fbf3fbf000000000010000f00000107070f070f070f07170718070f07000700"]},
+  "1016": {"kind": "lamp", "lit": true, "rects": [[12, 7, 15, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000e000e000e000e000e0000000000000000000", "art": ["fefcfefc000000000800f0000080e0e0f0e0f0e0f0e0e8e018e0f0e000e000e0"]},
+  "1019": {"kind": "lamp", "lit": true, "rects": [[0, 7, 3, 12]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000700070007000700070000000000000000", "art": ["3fbf3fbf000000000010000f00000107070f070f070f07170718070f07000700"]}
+ }
+}

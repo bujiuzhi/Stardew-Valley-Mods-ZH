@@ -1,0 +1,10 @@
+{
+ "family": "VanillaCraftables",
+ "columns": 8,
+ "rows": 72,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "304": {"kind": "lamp", "lit": true, "rects": [[6, 3, 9, 8]], "votes": "1/1", "source": "codex", "mask": "00000000000003c003c003c003c003c003c00000000000000000000000000000", "art": ["00000180000003c007e007e007e003c00bd0081007e000000000000000000100"]},
+  "305": {"kind": "lamp", "lit": true, "rects": [[6, 3, 9, 8]], "votes": "1/1", "source": "codex", "mask": "000000000000000003c007e007e003c003c00000000000000000000000000000", "art": ["0000024003c000000ff00ff00ff00ff003c00000000000000000000000000000"]}
+ }
+}

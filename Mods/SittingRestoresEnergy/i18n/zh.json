@@ -1,0 +1,15 @@
+{
+  "DylanJames.Stamina.Config.Section.Gameplay": "玩法设置",
+  "DylanJames.Stamina.Config.EnergyPerSecond.Name": "体力恢复量",
+  "DylanJames.Stamina.Config.EnergyPerSecond.Tooltip": "坐下时每个间隔恢复的体力。",
+  "DylanJames.Stamina.Config.TickRateSeconds.Name": "恢复间隔（秒）",
+  "DylanJames.Stamina.Config.TickRateSeconds.Tooltip": "坐下时两次恢复之间的秒数。",
+  "DylanJames.Stamina.Config.MaxEnergyRecovery.Name": "体力恢复上限（百分比）",
+  "DylanJames.Stamina.Config.MaxEnergyRecovery.Tooltip": "坐下休息最多能恢复到总活力的百分之几。",
+  "DylanJames.Stamina.Config.Section.Location": "地点设置",
+  "DylanJames.Stamina.Config.EnableIndoors.Name": "室内启用",
+  "DylanJames.Stamina.Config.EnableIndoors.Tooltip": "在室内坐下时恢复体力。",
+  "DylanJames.Stamina.Config.EnableOutdoors.Name": "室外启用",
+  "DylanJames.Stamina.Config.EnableOutdoors.Tooltip": "在室外坐下时恢复体力。",
+  "DylanJames.Stamina.Config.Note.Text": "可按自己的玩法调整这些数值。想恢复原设置，请点页面底部的「默认」。"
+}

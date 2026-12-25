@@ -1,0 +1,9 @@
+{
+ "name": "Woods",
+ "width": 60,
+ "height": 32,
+ "objects": [
+  {"cols": [7, 7], "rows": [5, 6], "baseRow": 6, "check": [[7,5,1022],[7,6,1047]], "name": "Standing stone column"},
+  {"cols": [8, 9], "rows": [5, 7], "baseRow": 7, "check": [[8,5,1091],[9,5,1092],[8,6,1116],[9,6,1117],[8,7,1141],[9,7,1142]], "name": "Stone shrine"}
+ ]
+}

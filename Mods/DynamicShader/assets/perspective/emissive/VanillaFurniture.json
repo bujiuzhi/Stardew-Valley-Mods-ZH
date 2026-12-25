@@ -1,0 +1,26 @@
+{
+ "family": "VanillaFurniture",
+ "columns": 32,
+ "rows": 93,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "1443": {"kind": "lamp", "lit": false, "rects": [[4, 13, 13, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000000000000000000000000000000000000000000000fc01020", "art": ["000000000000000000000000000000000000000000000000000000000fc01020"]},
+  "1444": {"kind": "lamp", "lit": true, "rects": [[4, 13, 13, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000000000000000000fc01fe03ff0", "art": ["000000000000000000000000000000000000000000000000000000000fc017a0"]},
+  "1445": {"kind": "lamp", "lit": false, "rects": [[2, 10, 14, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000003ff840044004400440044004", "art": ["00000000000000000000000000000000000000003ff840044004400440044004"]},
+  "1446": {"kind": "lamp", "lit": true, "rects": [[2, 10, 14, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000007ffc7ffc7ffc7ffc7ffc7ffc", "art": ["00000000000000000000000000000000000000003ff84004400447c44fe45ff4"]},
+  "1447": {"kind": "lamp", "lit": false, "rects": [[4, 12, 11, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000fe01ff03ff83ffc", "art": ["00000000000000000000000000000000000000000000000000000f801fc03fc0"]},
+  "1448": {"kind": "lamp", "lit": true, "rects": [[4, 12, 11, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000000000000000000fe01ff03ff8", "art": ["000000000000000000000000000000000000000000000000000003800fe01ff0"]},
+  "1449": {"kind": "lamp", "lit": false, "rects": [[4, 13, 11, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000000", "art": ["00000000000000000000000000000000000000000000000000000ff01c381818"]},
+  "1450": {"kind": "lamp", "lit": true, "rects": [[4, 13, 11, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000000000000000000ff00ff01ff8", "art": ["000000000000000000000000000000000000000000000000000007e0081013c8"]},
+  "1475": {"kind": "lamp", "lit": false, "rects": [[3, 0, 14, 10]], "votes": "1/1", "source": "codex", "mask": "1020102010200fc00000102014a0048000000000000000000000000000000000", "art": ["1fe01ce018601fe017a015a015a015a015a00000000000000000000000000000"]},
+  "1476": {"kind": "lamp", "lit": true, "rects": [[3, 0, 14, 10]], "votes": "1/1", "source": "codex", "mask": "3ff03ff07ff87ff87ff87ff87ff87ff87ff83ff01fe000000000000000000000", "art": ["1ce0102010200fc00000112015a00e8000000100000000000000000000000000"]},
+  "1477": {"kind": "lamp", "lit": false, "rects": [[1, 0, 14, 15]], "votes": "1/1", "source": "codex", "mask": "4004438443843ff80000000000000000000060001ff000000000000000000000", "art": ["4004438443843ff80000000000000000000060001ff000000000000000000000"]},
+  "1478": {"kind": "lamp", "lit": true, "rects": [[1, 0, 14, 15]], "votes": "1/1", "source": "codex", "mask": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe", "art": ["438447c447c43ff80fe00fe007c007c007c047c43ff807c00fe00fe00fe00fe0"]},
+  "1479": {"kind": "lamp", "lit": false, "rects": [[2, 0, 13, 7]], "votes": "1/1", "source": "codex", "mask": "3ffc3ffc3ffc3ffc3ffc3ffc3ff81ff000000000000000000000000000000000", "art": ["3fc83fc83fc83f881f080010002003c000000000000000000000000002000300"]},
+  "1480": {"kind": "lamp", "lit": true, "rects": [[2, 0, 13, 7]], "votes": "1/1", "source": "codex", "mask": "3ff83ff83ff83ff83ff83ff81ff00fe000000000000000000000000000000000", "art": ["1ff03ff83ff83ff81ff01ff00fe0000000000000000000000000000000000000"]},
+  "1481": {"kind": "lamp", "lit": false, "rects": [[2, 0, 13, 11]], "votes": "1/1", "source": "codex", "mask": "07e0066004201008224424242424242424246426342c0ff00000000000000000", "art": ["37ec300c29944ff250025012525252521a581bd803c000000000000000000180"]},
+  "1482": {"kind": "lamp", "lit": true, "rects": [[2, 0, 13, 11]], "votes": "1/1", "source": "codex", "mask": "3ffc3ffc3ffc7ffe7ffe7ffe7ffe7ffe7ffe3ffc0ff000000000000000000000", "art": ["1ff81ff83ffc2ff45dba5bda5bd81bd80bd00180000000000000000000000000"]},
+  "1509": {"kind": "lamp", "lit": false, "rects": [[1, 0, 14, 8]], "votes": "1/1", "source": "codex", "mask": "60001ff00000000000000000000060001ff00000000000000000000000000000", "art": ["60001ff00000000000000000000060001ff00000000000000000000000000000"]},
+  "1510": {"kind": "lamp", "lit": true, "rects": [[1, 0, 14, 8]], "votes": "1/1", "source": "codex", "mask": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffc0000000000000000000000000000", "art": ["7ffc3ff807c01ff01ff01ff01ff04fe43ff80000000000000000000000000000"]}
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "family": "zrsvwallsfloorcopy",
+ "columns": 16,
+ "rows": 35,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "60": {"kind": "window", "lit": true, "rects": [[3, 0, 6, 14], [11, 0, 14, 14]], "votes": "1/1", "source": "codex", "mask": "0000000070700000707070707070707000007070707000007070000000000000", "art": ["7070707070707070707070707070707070707070707070707070707070700000"]},
+  "76": {"kind": "window", "lit": true, "rects": [[3, 3, 6, 15], [11, 3, 14, 15]], "votes": "1/1", "source": "codex", "mask": "00000000ffffffffffffffff00000000000088888888f8f8f8f8f8f8f8f8f8f8", "art": ["ffffffffffff0000000000000000000000007070707070707070707070707070"]},
+  "90": {"kind": "window", "lit": true, "rects": [[8, 1, 9, 6], [12, 1, 13, 6], [1, 9, 6, 14]], "votes": "1/1", "source": "codex", "mask": "00000100010000000000010001000000000000000000000001ff000000000000", "art": ["003f09000900002a0000092a0900002a00000000ffffffff0000000000000000"]},
+  "92": {"kind": "window", "lit": true, "rects": [[3, 0, 6, 8], [11, 0, 14, 8]], "votes": "1/1", "source": "codex", "mask": "f8f8f8f88888f8f8f8f88888f8f8888888880000000000000000000000000000", "art": ["7070707070707070707070707070707070700000000000000000000000000000"]}
+ }
+}

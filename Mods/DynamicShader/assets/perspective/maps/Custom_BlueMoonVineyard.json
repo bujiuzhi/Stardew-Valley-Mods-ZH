@@ -1,0 +1,11 @@
+{
+ "name": "Custom_BlueMoonVineyard",
+ "width": 57,
+ "height": 80,
+ "objects": [
+  {"pattern": "town:8,10", "at": [20, -10], "loose": [[28,28,0,0]], "check": [[28,0,386],[29,0,330],[30,0,331],[31,0,332],[32,0,333],[33,0,334],[34,0,335],[35,0,336]], "name": "Partially visible blue building with red door"},
+  {"pattern": "town:0,5", "at": [40, -5], "loose": [[40,40,3,4],[42,42,3,4],[44,46,3,4],[47,47,4,4]], "check": [[42,0,163],[47,0,168],[44,1,197],[41,2,226],[46,2,231],[43,3,260],[40,4,56],[45,4,294]], "name": "Peach-colored house with red roof and front steps"},
+  {"pattern": "z_extras:0,9", "at": [23, 14], "loose": [[32,32,29,31],[33,33,29,31]], "check": [[29,23,232],[30,24,258],[31,25,284],[33,26,311],[23,28,702],[25,29,378],[26,30,404],[27,31,430]], "name": "Blue house with orange roof and stone chimney"},
+  {"cols": [24, 26], "rows": [45, 47], "baseRow": 47, "kind": "structure", "check": [[24,45,5127],[25,45,5128],[26,45,5129],[24,46,5152],[26,46,5154],[24,47,5177],[25,47,5178],[26,47,5179]], "name": "Blue Moon Vineyard wooden sign"}
+ ]
+}

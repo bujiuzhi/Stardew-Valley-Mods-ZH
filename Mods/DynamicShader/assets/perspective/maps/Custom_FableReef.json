@@ -1,0 +1,8 @@
+{
+ "name": "Custom_FableReef",
+ "width": 85,
+ "height": 72,
+ "objects": [
+  {"pattern": "FirstSlashGuildBuilding:0,0", "at": [34, 22], "loose": [[34,34,28,32],[50,51,30,32],[34,34,33,37],[53,53,38,39],[36,37,39,40],[53,53,40,41]], "check": [[41,24,48],[41,27,140],[47,29,154],[52,31,365],[36,34,595],[40,36,574],[42,38,329],[46,40,373]], "name": "Large blue-roofed wooden building with attached stone tower, chimney and side annex"}
+ ]
+}

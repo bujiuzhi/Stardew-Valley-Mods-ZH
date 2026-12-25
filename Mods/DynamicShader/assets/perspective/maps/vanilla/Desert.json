@@ -1,0 +1,8 @@
+{
+ "name": "Desert",
+ "width": 50,
+ "height": 60,
+ "objects": [
+  {"cols": [3, 10], "rows": [41, 51], "baseRow": 51, "roofLine": [[3.25, 45.75], [5.0, 47.25], [9.0, 47.25], [10.75, 45.75]], "roofRate": 1.0, "check": [[8,41,335],[3,43,170],[6,44,244],[10,45,264],[4,47,290],[7,48,309],[10,49,328],[5,51,355]], "name": "Pink two-tier desert shop with rooftop pools"}
+ ]
+}

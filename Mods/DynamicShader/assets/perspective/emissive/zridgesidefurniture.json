@@ -1,0 +1,22 @@
+{
+ "family": "zridgesidefurniture",
+ "columns": 32,
+ "rows": 64,
+ "legend": "tiles[index]: kind window|lamp|other; lit = drawn glowing in the art; rects = glass rectangles [x0,y0,x1,y1] inclusive, tile pixels; votes = crops that reported it / crops that saw it; mask = glass pixels, 16 rows x 4 hex digits, bit x of a row = pixel x, keyed by colour inside rects unless maskFrom says nighttiles (brightened pixels of the pair) or overlay (bright pixels of a light overlay sheet); source codex|nighttiles|both|overlay; dayTile/nightTile = the NightTiles pair (the game swaps day -> night tile itself)",
+ "tiles": {
+  "1614": {"kind": "window", "lit": true, "rects": [[2, 4, 12, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000003c00ff01ff81ff83ffc3ffc3ffc3ffc3ffc1ff80ff00000", "art": ["0000000000000000000000000000000000000000000000000000000000000000"]},
+  "1615": {"kind": "window", "lit": false, "rects": [[2, 4, 13, 15]], "votes": "1/1", "source": "codex", "mask": "000000000000000000001ff81ff83ffc3ffc3ffc3ffc3ffc3ffc3ffc1ff80000", "art": ["0000000000001ff83ffc700ee007c003c003c003c003c003c003c003e007ffff"]},
+  "1646": {"kind": "window", "lit": true, "rects": [[2, 0, 12, 10]], "votes": "1/1", "source": "codex", "mask": "00000ff01ff83ffc3ffc3ffc3ffc3ffc3ff81ff0000000000000000000000000", "art": ["00000ff01ff83ffc3ffc3ffc3ffc3ffc1ff80ff0000000000000000000000000"]},
+  "1647": {"kind": "window", "lit": false, "rects": [[2, 0, 13, 10]], "votes": "1/1", "source": "codex", "mask": "00001ff83ffc3ffc3ffc3ffc3ffc3ffc3ffc1ff8000000000000000000000000", "art": ["ffffe007c003c003c003c003c003c003c003e007ffffffff7ffe000000000000"]},
+  "1678": {"kind": "window", "lit": true, "rects": [[2, 10, 13, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000000000018003c00ff00ff00000", "art": ["00000000000000000000000002400240466245a26db67bde47e21ff87ffeffff"]},
+  "1679": {"kind": "window", "lit": false, "rects": [[2, 10, 13, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000180018007e01ff81ff81ff80000", "art": ["00000000000000000000000002400240466244226c36781e4002000040027ffe"]},
+  "1710": {"kind": "window", "lit": true, "rects": [[2, 0, 13, 7]], "votes": "1/1", "source": "codex", "mask": "00000ff01ff83ffc3ffc3ff81ff0000000000000000000000000000000000000", "art": ["00003ffc3ffc3ffc3ffc3ffc3ffc000000000000000000000000000000000000"]},
+  "1711": {"kind": "window", "lit": false, "rects": [[2, 0, 13, 7]], "votes": "1/1", "source": "codex", "mask": "00001ff83ffc3ffc3ffc3ffc1ff8000000000000000000000000000000000000", "art": ["7ffe4002400240024002400240027ffe7ffe0000000000000000000000000000"]},
+  "1758": {"kind": "lamp", "lit": false, "rects": [[2, 13, 14, 15]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000000", "art": ["00000000000000000000000000000000000000000000000000000ff01c381818"]},
+  "1759": {"kind": "lamp", "lit": true, "rects": [[1, 12, 15, 15]], "votes": "1/1", "source": "codex", "mask": "00000000000000000000000000000000000000000000000000000ff01ff81ff8", "art": ["000000000000000000000000000000000000000000000000000007e0081013c8"]},
+  "1783": {"kind": "lamp", "lit": false, "rects": [[5, 1, 12, 14]], "votes": "1/1", "source": "codex", "mask": "0000000000000000000000000000000000000000000000000000000000000000", "art": ["1818318c324c200423c423c423c4200422442244266423c420042004300c1ff8"]},
+  "1784": {"kind": "lamp", "lit": true, "rects": [[5, 1, 12, 14]], "votes": "1/1", "source": "codex", "mask": "000000000000000000000000000003c007e007e007e007e003c0000000000000", "art": ["1008100820042004200423c4200433cc37ec37ec37ec37ec23c4200403c00ff0"]},
+  "1790": {"kind": "lamp", "lit": false, "rects": [[2, 0, 14, 13]], "votes": "1/1", "source": "codex", "mask": "07e0000000000000000000000000000000000000000000000000000000000000", "art": ["3ffc318c29944ff250025012525252521a581bd803c000000000018001800180"]},
+  "1791": {"kind": "lamp", "lit": true, "rects": [[1, 0, 15, 13]], "votes": "1/1", "source": "codex", "mask": "1ff83ffc3ffc7ffe7ffe7ffe7ffe5ffa5ffa1bd80bd000000180018000000000", "art": ["1ff81ff83ffc2ff45dba5bda5bda1bd80bd00180000000000180018000000000"]}
+ }
+}

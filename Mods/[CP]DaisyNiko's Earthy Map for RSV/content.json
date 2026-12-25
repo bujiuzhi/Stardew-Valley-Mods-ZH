@@ -1,0 +1,78 @@
+{
+	"Format": "2.0",
+	"Changes": [
+//RSV Map
+		{
+			"LogName": "Village Map",
+			"Action": "EditImage",
+			"Target": "LooseSprites/RSVMap",
+			"FromFile": "assets/RSVMap_{{season}}.png",
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+//RSV Icon
+		{
+			"LogName": "RSV Icon",
+			"Action": "EditImage",
+			"Target": "LooseSprites/RSVIcon",
+			"FromFile": "assets/RSVIcon.png",
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+//RSV Icon Season
+		{
+			"LogName": "RSV Icon",
+			"Action": "EditImage",
+			"Target": "LooseSprites/RSVIcon",
+			"FromFile": "assets/RSVIcon_{{season}}.png",
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+//RSV Worldmap
+		{
+			"LogName": "RSV World Map",
+			"Action": "EditImage",
+			"Target": "LooseSprites/RSVWorldMap",
+			"FromFile": "assets/RSVWorldMap.png",
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+//RSV Worldmap Season
+		{
+			"LogName": "RSV World Map",
+			"Action": "EditImage",
+			"Target": "LooseSprites/RSVWorldMap",
+			"FromFile": "assets/RSVWorldMap_{{season}}.png",
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+//RSV Interior Shield
+		{
+			"LogName": "RSV Shield Interior",
+			"Action": "EditImage",
+			"Target": "Maps/z_rsvinterior",
+			"FromFile": "assets/Shield_{{season}}.png",
+			"ToArea": {"X": 128, "Y":469, "Width": 16, "Height": 27},
+			"PatchMode": "Overlay",
+			"When": {
+				"HasMod": "Rafseazz.RSVCP",
+			},
+			"Update": "OnLocationChange",
+		},
+	]
+}

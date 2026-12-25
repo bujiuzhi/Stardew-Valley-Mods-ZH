@@ -1,0 +1,10 @@
+{
+ "name": "Custom_GrampletonFields",
+ "width": 194,
+ "height": 156,
+ "objects": [
+  {"cols": [88, 106], "rows": [5, 10], "baseRow": 10, "loose": [[93,95,8,8],[99,101,8,8]], "roofLine": [[88.0, 7.5], [107.0, 7.5]], "roofRate": 0.5, "check": [[93,5,1107],[104,5,1107],[96,6,1132],[88,7,2257],[99,7,2259],[95,8,1203],[90,10,1177],[101,10,1177]], "name": "Long wooden shelter with a red tiled roof"},
+  {"cols": [164, 167], "rows": [19, 29], "baseRow": 29, "roofLine": [[164.25, 23.25], [167.75, 23.25]], "roofRate": 0.5, "check": [[166,19,671],[164,21,4149],[165,22,7584],[167,23,4671],[164,25,4558],[166,26,11267],[167,27,4207],[165,29,4254]], "name": "Tall stone tower with dark pointed roof and golden wall sign"},
+  {"cols": [163, 165], "rows": [149, 150], "baseRow": 150, "kind": "structure", "check": [[163,149,4946],[164,149,3256],[165,149,3257],[163,150,4996],[164,150,3281],[165,150,3282]], "name": "Wooden rowboat"}
+ ]
+}

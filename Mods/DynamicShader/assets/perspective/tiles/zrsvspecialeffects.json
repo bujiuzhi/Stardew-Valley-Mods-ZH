@@ -1,0 +1,16 @@
+{
+ "family": "zrsvspecialeffects",
+ "columns": 7,
+ "rows": 8,
+ "legend": "offsets[row*columns+col]: -128 unknown, -127 empty tile, -1 flat, -2 tileable, n>=0 rows down to the ground row",
+ "offsets": [
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1,
+  -1,-1,-1,-1,-1,-1,-1
+ ]
+}

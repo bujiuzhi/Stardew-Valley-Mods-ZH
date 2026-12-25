@@ -1,0 +1,13 @@
+{
+ "name": "Custom_Ridgeside_Ridge",
+ "width": 110,
+ "height": 50,
+ "objects": [
+  {"pattern": "zridgesidebuildings:36,27", "at": [51, -13], "loose": [[91,91,19,19]], "check": [[91,14,2183],[87,16,2353],[90,16,2356],[88,17,2441],[87,18,1959],[90,18,1962],[88,19,2022],[91,19,2025]], "name": "Dark red wooden house with a steep roof"},
+  {"cols": [0, 1], "rows": [20, 24], "baseRow": 24, "kind": "flat", "check": [[0,20,1803],[1,20,955],[1,21,19],[0,22,916],[1,22,919],[0,23,1917],[0,24,1021],[1,24,1023]], "name": "Stone bridge"},
+  {"cols": [95, 98], "rows": [20, 20], "baseRow": 20, "kind": "flat", "check": [[95,20,780],[96,20,781],[97,20,782],[98,20,783]], "name": "Wooden bridge"},
+  {"cols": [94, 94], "rows": [23, 24], "baseRow": 24, "kind": "structure", "check": [[94,23,6],[94,24,25]], "name": "Stone shrine"},
+  {"cols": [79, 83], "rows": [24, 24], "baseRow": 24, "kind": "flat", "check": [[79,24,780],[80,24,781],[81,24,782],[82,24,781],[83,24,783]], "name": "Wooden bridge"},
+  {"cols": [79, 83], "rows": [25, 25], "baseRow": 25, "kind": "flat", "check": [[79,25,780],[80,25,782],[81,25,781],[82,25,782],[83,25,783]], "name": "Wooden bridge"}
+ ]
+}

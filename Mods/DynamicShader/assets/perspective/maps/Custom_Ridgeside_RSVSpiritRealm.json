@@ -1,0 +1,24 @@
+{
+ "name": "Custom_Ridgeside_RSVSpiritRealm",
+ "width": 100,
+ "height": 100,
+ "objects": [
+  {"cols": [68, 68], "rows": [12, 16], "baseRow": 16, "kind": "structure", "check": [[68,12,538],[68,13,1901],[68,14,1513],[68,15,1538],[68,16,1652]], "name": "Tall fluted stone column"},
+  {"cols": [31, 32], "rows": [13, 16], "baseRow": 16, "kind": "structure", "check": [[31,13,3032],[32,13,442],[31,14,1513],[32,14,467],[31,15,1538],[32,15,492],[31,16,1653],[32,16,517]], "name": "Standalone carved stone pillar"},
+  {"cols": [67, 67], "rows": [13, 14], "baseRow": 14, "kind": "structure", "check": [[67,13,1654],[67,14,50]], "name": "Green crystal monument on stone pedestal"},
+  {"cols": [46, 50], "rows": [14, 18], "baseRow": 18, "kind": "structure", "check": [[47,14,2041],[50,14,1866],[47,15,2091],[50,15,1916],[48,16,2141],[46,17,1621],[48,17,1623],[46,18,1646]], "name": "Ornate stone gate with twin pillars"},
+  {"cols": [96, 96], "rows": [18, 19], "baseRow": 19, "kind": "structure", "check": [[96,18,440],[96,19,50]], "name": "Green crystal monument on pedestal"},
+  {"cols": [60, 60], "rows": [19, 22], "baseRow": 22, "kind": "structure", "check": [[60,19,1488],[60,20,1513],[60,21,1538],[60,22,1563]], "name": "Stone column monument"},
+  {"cols": [44, 44], "rows": [20, 23], "baseRow": 23, "kind": "structure", "check": [[44,20,2007],[44,21,2057],[44,22,1538],[44,23,1563]], "name": "Stone column monument"},
+  {"cols": [96, 96], "rows": [23, 24], "baseRow": 24, "kind": "structure", "check": [[96,23,1692],[96,24,1723]], "name": "Purple crystal monument on pedestal"},
+  {"cols": [59, 59], "rows": [26, 29], "baseRow": 29, "kind": "structure", "check": [[59,26,2551],[59,27,2603],[59,28,1538],[59,29,1563]], "name": "Stone column monument"},
+  {"cols": [41, 41], "rows": [27, 30], "baseRow": 30, "kind": "structure", "check": [[41,27,2031],[41,28,1513],[41,29,1538],[41,30,1652]], "name": "Stone column monument"},
+  {"cols": [15, 15], "rows": [61, 62], "baseRow": 62, "kind": "structure", "check": [[15,61,25],[15,62,50]], "name": "Green crystal obelisk on stone pedestal"},
+  {"cols": [23, 23], "rows": [66, 67], "baseRow": 67, "kind": "structure", "check": [[23,66,25],[23,67,50]], "name": "Green crystal obelisk on stone pedestal"},
+  {"cols": [5, 5], "rows": [67, 68], "baseRow": 68, "kind": "structure", "check": [[5,67,1692],[5,68,1717]], "name": "Purple flame pedestal"},
+  {"cols": [1, 1], "rows": [77, 78], "baseRow": 78, "kind": "structure", "check": [[1,77,416],[1,78,50]], "name": "Green crystal monument"},
+  {"cols": [36, 36], "rows": [83, 84], "baseRow": 84, "kind": "structure", "check": [[36,83,25],[36,84,50]], "name": "Green crystal monument on a stone pedestal"},
+  {"cols": [5, 5], "rows": [86, 87], "baseRow": 87, "kind": "structure", "check": [[5,86,25],[5,87,50]], "name": "Green crystal monument on a stone pedestal"},
+  {"cols": [59, 59], "rows": [87, 88], "baseRow": 88, "kind": "structure", "check": [[59,87,25],[59,88,50]], "name": "Green crystal monument on a stone pedestal"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "DesertFestival",
+ "width": 50,
+ "height": 72,
+ "objects": [
+  {"cols": [16, 22], "rows": [2, 8], "baseRow": 8, "loose": [[21,21,7,8]], "check": [[18,2,453],[17,3,153],[16,4,204],[21,4,128],[20,5,102],[18,6,132],[17,7,163],[16,8,194]], "name": "Red canopy market stall"},
+  {"cols": [7, 9], "rows": [3, 6], "baseRow": 6, "kind": "structure", "check": [[7,3,108],[8,3,109],[9,3,110],[7,4,140],[7,5,172],[9,5,174],[7,6,204],[9,6,206]], "name": "Wooden entrance gate"},
+  {"cols": [10, 14], "rows": [4, 6], "baseRow": 6, "kind": "structure", "check": [[10,4,1195],[12,4,1746],[14,4,1756],[11,5,1595],[13,5,1603],[10,6,609],[12,6,611],[14,6,613]], "name": "Large shop sign with arrow"},
+  {"cols": [34, 40], "rows": [5, 14], "baseRow": 14, "loose": [[34,34,5,5],[39,40,5,5],[34,34,6,6],[35,35,6,6],[36,36,6,7],[34,34,7,8],[35,35,7,8],[38,39,7,7],[39,39,8,8],[40,40,8,9],[34,34,13,14]], "roofLine": [[34.0, 11.0], [36.0, 11.0], [37.5, 9.25], [39.0, 11.0], [41.0, 11.0]], "roofRate": 1.0, "check": [[38,5,43],[34,7,55],[35,8,397],[36,9,387],[36,10,838],[37,11,904],[37,12,484],[38,13,517]], "name": "Purple pointed-roof tent"},
+  {"cols": [23, 30], "rows": [6, 18], "baseRow": 18, "loose": [[23,23,6,7],[24,24,6,7],[25,25,6,6],[23,23,7,7],[30,30,10,12],[24,24,17,18],[29,29,17,18]], "check": [[28,6,21],[29,8,172],[30,9,119],[25,11,435],[27,12,30],[29,14,96],[24,16,283],[30,17,313]], "name": "Large olive tent with tusked entrance"},
+  {"cols": [44, 44], "rows": [6, 7], "baseRow": 7, "kind": "structure", "check": [[44,6,857],[44,7,723]], "name": "Stone statue on a pedestal"},
+  {"cols": [43, 48], "rows": [12, 17], "baseRow": 17, "loose": [[46,47,16,17]], "check": [[45,12,927],[43,13,699],[47,13,1025],[45,14,733],[43,15,763],[47,15,767],[45,16,797],[47,17,43]], "name": "Green-roofed merchant wagon"},
+  {"cols": [14, 16], "rows": [13, 16], "baseRow": 16, "kind": "flat", "check": [[14,13,298],[15,13,444],[16,13,416],[14,14,330],[15,14,331],[16,14,512]], "name": "Wooden platform with display boards"},
+  {"pattern": "desert_festival_tilesheet:13,24", "at": [-8, -8], "loose": [[11,11,18,19]], "check": [[8,17,817],[8,18,849],[7,19,906],[6,20,911],[5,21,942],[11,21,948],[10,22,979],[9,23,1010]], "name": "Food stall tent with chimney and utensil sign"},
+  {"pattern": "desert_festival_tilesheet:8,11", "at": [4, 23], "loose": [[12,12,40,42],[13,13,41,42]], "check": [[15,34,409],[15,35,396],[15,36,428],[15,37,460],[16,38,493],[17,39,526],[17,40,558],[17,41,590]], "name": "Large market tent with pale canopy and red carpet"},
+  {"pattern": "desert_festival_tilesheet:8,11", "at": [15, 23], "loose": [[28,28,34,34],[23,23,40,42],[29,29,40,42],[24,24,41,42],[28,28,41,42]], "check": [[26,34,364],[27,35,397],[27,36,429],[27,37,461],[28,38,494],[29,39,1054],[29,40,1235],[23,42,321]], "name": "Large open-front market tent with pale canopy and red carpeted platform"},
+  {"cols": [43, 45], "rows": [38, 40], "baseRow": 40, "kind": "structure", "check": [[44,38,412],[44,39,444]], "name": "Market stand on an orange rug"},
+  {"cols": [35, 35], "rows": [40, 42], "baseRow": 42, "kind": "structure", "check": [[35,40,5],[35,41,8],[35,42,11]], "name": "Statue on a pedestal"},
+  {"pattern": "desert_festival_tilesheet:10,19", "at": [15, 29], "check": [[25,48,619],[27,48,621],[25,49,1302],[26,49,1304],[25,50,1366],[26,50,686],[27,50,685],[27,51,717]], "name": "Brown tent with a dark entrance"},
+  {"cols": [43, 44], "rows": [49, 51], "baseRow": 51, "kind": "structure", "check": [[44,49,641],[44,50,673]], "name": "Cactus monument with stepped pedestal"}
+ ]
+}

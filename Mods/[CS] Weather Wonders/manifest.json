@@ -1,0 +1,22 @@
+{
+  "Name": "Weather Wonders - Stable",
+  "Author": "Kanadeyoru",
+  "Version": "1.4.10-stable",
+  "Description": "Expansion for the weather system, everything made to be vanilla-friendly!",
+  "UniqueID": "Kana.WeatherWonders",
+  "UpdateKeys": ["Nexus:23868"],
+  "Dependencies": [
+    {
+      "UniqueID": "leclair.cloudyskies"
+    },
+    {
+      "UniqueID": "Esca.FarmTypeManager"
+    },
+    {
+      "UniqueID": "leclair.morenightlyevents"
+    }
+  ],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "name": "Custom_Ridgeside_RSVTheHike",
+ "width": 80,
+ "height": 85,
+ "objects": [
+  {"pattern": "zridgesidebuildings:55,4", "at": [-20, 12], "check": [[38,16,1061],[38,17,911],[38,18,431],[38,19,493],[38,20,555],[38,21,617],[38,22,679],[38,23,741]], "name": "Ruined building with collapsed roof and exposed beams"},
+  {"cols": [56, 62], "rows": [35, 42], "baseRow": 42, "roofLine": [[56.0, 41.0], [58.0, 41.0], [58.25, 40.0], [60.5, 38.0], [62.75, 40.0]], "roofRate": 0.75, "check": [[59,35,472],[59,36,511],[59,37,550],[59,38,589],[59,39,60],[59,40,74],[59,41,88],[59,42,102]], "name": "Wooden shed with steep green roof, chimney and attached left lean-to"}
+ ]
+}
