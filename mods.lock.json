@@ -1,0 +1,1140 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.6.15",
+  "smapiVersion": "4.5.2",
+  "mods": [
+    {
+      "id": "aedenthorn.SelfServe",
+      "name": "Self Serve",
+      "version": "0.2.0",
+      "manifest": "SelfServe/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/11313?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:11313"
+      ],
+      "requires": []
+    },
+    {
+      "id": "Atesba.DisplayMonsterHealth",
+      "name": "Display Monster Health",
+      "version": "1.3.0",
+      "manifest": "DisplayMonsterHealth/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/20984?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:20984"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Az.Foliage",
+      "name": "Simple Foliage",
+      "version": "3.7.1",
+      "manifest": "[CP] Simple Foliage/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/8164?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:8164"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "bcmpinc.MovementSpeed",
+      "name": "Movement Speed",
+      "version": "7.3",
+      "manifest": "MovementSpeed/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/2736?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:2736"
+      ],
+      "requires": [
+        "bcmpinc.StardewHack"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "bcmpinc.StardewHack",
+      "name": "StardewHack",
+      "version": "7.4",
+      "manifest": "StardewHack/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3213?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:3213"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "bcmpinc.WearMoreRings",
+      "name": "Wear More Rings",
+      "version": "7.9",
+      "manifest": "WearMoreRings/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3214?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:3214"
+      ],
+      "requires": [
+        "bcmpinc.StardewHack"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Bouhm.NPCMapLocations",
+      "name": "NPC Map Locations",
+      "version": "3.5.2",
+      "manifest": "NPCMapLocations/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/239?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:239"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "ChibiKyu.FishingAssistant2",
+      "name": "Fishing Assistant 3",
+      "version": "3.4.1",
+      "manifest": "FishingAssistant/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/5815?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:5815"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DaisyNiko.EarthyInterface",
+      "name": "Earthy Interface",
+      "version": "1.2",
+      "manifest": "[CP] DaisyNiko's Earthy Interface/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/13658?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:13658"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DaisyNiko.EarthyInteriors",
+      "name": "Earthy Interiors",
+      "version": "1.2.2",
+      "manifest": "[CP] DaisyNiko's Earthy Interiors/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/14790?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:14790"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DaisyNiko.EarthyRecolour",
+      "name": "Earthy Recolour",
+      "version": "1.4.4",
+      "manifest": "[CP] DaisyNiko's Earthy Recolour/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/5255?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:5255"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DaisyNiko.Tilesheets",
+      "name": "DaisyNiko's Tilesheets",
+      "version": "2.0.2",
+      "manifest": "[CP] DaisyNiko's Tilesheets/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/4736?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:4736"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DazUki.UIInfoSuite2Alt",
+      "name": "UI Info Suite 2 Alternative",
+      "version": "2.9.3",
+      "manifest": "UIInfoSuite2Alt/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/43127?tab=files",
+        "https://github.com/dazuki/UIInfoSuite2Alt/releases"
+      ],
+      "updateKeys": [
+        "Nexus:43127",
+        "GitHub:dazuki/UIInfoSuite2Alt"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "DIGUS.MailFrameworkMod",
+      "name": "Mail Framework Mod",
+      "version": "1.20.0",
+      "manifest": "MailFrameworkMod/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1536?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1536"
+      ],
+      "requires": []
+    },
+    {
+      "id": "dylanjames.sittingrestoresenergy",
+      "name": "Sitting Restores Energy",
+      "version": "0.0.8",
+      "manifest": "SittingRestoresEnergy/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/42891?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:42891"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Elle.SeasonalBuildings",
+      "name": "Elle's Seasonal Buildings",
+      "version": "1.3.5",
+      "manifest": "[CP] Elle's Seasonal Buildings/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1993?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1993"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Esca.FarmTypeManager",
+      "name": "Farm Type Manager (FTM)",
+      "version": "1.26.1",
+      "manifest": "FarmTypeManager/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3231?tab=files",
+        "https://github.com/Esca-MMC/FarmTypeManager/releases"
+      ],
+      "updateKeys": [
+        "Nexus:3231",
+        "GitHub:Esca-MMC/FarmTypeManager",
+        "ModDrop:598755"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "flashshifter.immersivefarm2remastered",
+      "name": "Immersive Farm 2 Remastered",
+      "version": "1.15.11",
+      "manifest": "Immersive Farm 2 Remastered/[CP] Immersive Farm 2 Remastered/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3753?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:3753@IF2R"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher",
+        "FlashShifter.SVE-IF2R-FTM",
+        "FlashShifter.StardewValleyExpandedCP",
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "FlashShifter.StardewValleyExpandedCP",
+      "name": "Stardew Valley Expanded",
+      "version": "1.15.11",
+      "manifest": "Stardew Valley Expanded/[CP] Stardew Valley Expanded/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3753?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:???"
+      ],
+      "requires": [
+        "FlashShifter.SVE-FTM",
+        "FlashShifter.SVECode",
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "FlashShifter.SVE-FTM",
+      "name": "Stardew Valley Expanded Farm Type Manager",
+      "version": "1.15.11",
+      "manifest": "Stardew Valley Expanded/[FTM] Stardew Valley Expanded/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3753?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:???"
+      ],
+      "requires": [
+        "Esca.FarmTypeManager"
+      ]
+    },
+    {
+      "id": "FlashShifter.SVE-IF2R-FTM",
+      "name": "Stardew Valley Expanded Forage Locations - Immersive Farm 2",
+      "version": "1.15.11",
+      "manifest": "Immersive Farm 2 Remastered/[FTM] Immersive Farm 2 Remastered/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3753?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:???"
+      ],
+      "requires": [
+        "Esca.FarmTypeManager"
+      ]
+    },
+    {
+      "id": "FlashShifter.SVECode",
+      "name": "Stardew Valley Expanded",
+      "version": "1.15.11",
+      "manifest": "Stardew Valley Expanded/Stardew Valley Expanded Code/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3753?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:???"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Goldenrevolver.HorseOverhaul",
+      "name": "Horse Overhaul",
+      "version": "1.5.9",
+      "manifest": "HorseOverhaul/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7911?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:7911"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "jeWel.MoreBooks",
+      "name": "MoreBooks",
+      "version": "1.1.10",
+      "manifest": "[CP] MoreBooks/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23891?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23891"
+      ],
+      "requires": [
+        "jeWel.MoreBooksCode",
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "jeWel.MoreBooksCode",
+      "name": "More Books",
+      "version": "1.1.10",
+      "manifest": "MoreBooks/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23891?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23891"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "JoXW.GiftTasteHelper",
+      "name": "Gift Taste Helper Continued x2",
+      "version": "1.2.5",
+      "manifest": "GiftTasteHelper/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/21001?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:21001"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Kana.WeatherWonders",
+      "name": "Weather Wonders - Stable",
+      "version": "1.4.10-stable",
+      "manifest": "[CS] Weather Wonders/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23868?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23868"
+      ],
+      "requires": [
+        "leclair.cloudyskies",
+        "Esca.FarmTypeManager",
+        "leclair.morenightlyevents",
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Kana.WeatherWonders.CC",
+      "name": "[CC] Weather Wonders - Stable",
+      "version": "1.4.10-stable",
+      "manifest": "[CC] Weather Wonders/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23868?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23868"
+      ],
+      "requires": [
+        "Kana.WeatherWonders",
+        "PeacefulEnd.CustomCompanions"
+      ]
+    },
+    {
+      "id": "Kana.WeatherWonders.DLL",
+      "name": "[DLL] Weather Wonders - Stable",
+      "version": "1.4.10-stable",
+      "manifest": "[DLL] Weather Wonders/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23868?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23868"
+      ],
+      "requires": [
+        "Kana.WeatherWonders"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Kana.WeatherWonders.FTM",
+      "name": "[FTM] Weather Wonders - Stable",
+      "version": "1.4.10-stable",
+      "manifest": "[FTM] Weather Wonders/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23868?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23868"
+      ],
+      "requires": [
+        "Kana.WeatherWonders",
+        "Esca.FarmTypeManager"
+      ]
+    },
+    {
+      "id": "Kyuya.allaccessories",
+      "name": "Kyuya's accessories Pack",
+      "version": "1.1.0",
+      "manifest": "[FS]Kyuya's Accessories Pack/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/12107?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:12107"
+      ],
+      "requires": [
+        "PeacefulEnd.FashionSense"
+      ]
+    },
+    {
+      "id": "Kyuya.allhairstyles",
+      "name": "Kyuya's hairstyles pack",
+      "version": "2.0.0",
+      "manifest": "[FS]Kyuya's hairstyles pack/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/11724?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:11724"
+      ],
+      "requires": [
+        "PeacefulEnd.FashionSense"
+      ]
+    },
+    {
+      "id": "Kyuya.allhats",
+      "name": "Kyuya's hats pack",
+      "version": "1.0.1",
+      "manifest": "[FS]Kyuya‘s hats Pack/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/11780?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:11780"
+      ],
+      "requires": [
+        "PeacefulEnd.FashionSense"
+      ]
+    },
+    {
+      "id": "Kyuya.ClothesPack1",
+      "name": "Kyuya's clothes pack-1",
+      "version": "1.0.0",
+      "manifest": "[FS]Kyuya's clothes pack-1/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/17716?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:17716"
+      ],
+      "requires": [
+        "PeacefulEnd.FashionSense"
+      ]
+    },
+    {
+      "id": "Kyuya.ClothesPack2",
+      "name": "Kyuya's clothes pack-2",
+      "version": "1.0.0",
+      "manifest": "[FS]Kyuya's clothes pack-2/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/17716?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:17716"
+      ],
+      "requires": [
+        "PeacefulEnd.FashionSense"
+      ]
+    },
+    {
+      "id": "Kyuya.FarmerBody",
+      "name": "[CP]More Elegant Farmer body",
+      "version": "5.0.5",
+      "manifest": "[CP]More Elegant Farmer body/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7331?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:7331"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ]
+    },
+    {
+      "id": "leclair.cloudyskies",
+      "name": "Cloudy Skies",
+      "version": "1.9.1",
+      "manifest": "CloudySkies/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/23135?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:23135@main"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "leclair.morenightlyevents",
+      "name": "More Nightly Events",
+      "version": "0.4.0",
+      "manifest": "MoreNightlyEvents/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/22612?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:22612@Main"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Local.ChineseSettings",
+      "name": "模组设置简中补丁",
+      "version": "1.0.0",
+      "manifest": "ChineseSettings/manifest.json",
+      "sources": [],
+      "updateKeys": [],
+      "requires": [
+        "spacechase0.GenericModConfigMenu"
+      ],
+      "localPack": "patches/local/ChineseSettings"
+    },
+    {
+      "id": "Local.FashionSenseHandMirrorZh",
+      "name": "Fashion Sense 手持镜简中补丁",
+      "version": "1.0.0",
+      "manifest": "FashionSenseHandMirrorZh/manifest.json",
+      "sources": [],
+      "updateKeys": [],
+      "requires": [
+        "PeacefulEnd.FashionSense",
+        "Pathoschild.ContentPatcher"
+      ],
+      "localPack": "patches/local/FashionSenseHandMirrorZh"
+    },
+    {
+      "id": "N3cro_92.WorldMapONLYSVE",
+      "name": "WorldMap for only Stardew Valley Expanded",
+      "version": "1.1.6",
+      "manifest": "[CP]DaisyNiko's Earthy for only SVE Maps/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/21788?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:21788@OSVE"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher",
+        "Pathoschild.ContentPatcher"
+      ]
+    },
+    {
+      "id": "N3cro_92.WorldMapRSV",
+      "name": "WorldMap for Ridgeside Village",
+      "version": "1.0.6",
+      "manifest": "[CP]DaisyNiko's Earthy Map for RSV/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/21792?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:21792"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ]
+    },
+    {
+      "id": "N3cro_92.WorldMapSVE",
+      "name": "WorldMap for Stardew Valley Expanded",
+      "version": "1.1.6",
+      "manifest": "[CP]DaisyNiko's Earthy Map for SVE/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/21788?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:21788@SVE"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher",
+        "Pathoschild.ContentPatcher"
+      ]
+    },
+    {
+      "id": "NCarigon.PassableCrops",
+      "name": "Passable Crops",
+      "version": "1.3.1",
+      "manifest": "PassableCrops/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/15223?tab=files"
+      ],
+      "updateKeys": [
+        "nexus:15223"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Nook.DynamicShader",
+      "name": "DynamicShader",
+      "version": "1.1.1",
+      "manifest": "DynamicShader/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/40775?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus: 40775"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "not4bene.MagicScepter",
+      "name": "MagicScepter",
+      "version": "2.0.17",
+      "manifest": "MagicScepter/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/8169?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:8169"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Nyapu.Portraits",
+      "name": "Nyapu's Portraits inspired by Dong",
+      "version": "1.6.9",
+      "manifest": "[CP] Nyapu's Portraits(1.6.9)/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/11491?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:11491"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher"
+      ]
+    },
+    {
+      "id": "Pathoschild.Automate",
+      "name": "Automate",
+      "version": "2.6.1",
+      "manifest": "Automate/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1063?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1063"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Pathoschild.ContentPatcher",
+      "name": "Content Patcher",
+      "version": "2.9.1",
+      "manifest": "ContentPatcher/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1915?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1915"
+      ],
+      "requires": []
+    },
+    {
+      "id": "Pathoschild.DataLayers",
+      "name": "Data Layers",
+      "version": "1.23.0",
+      "manifest": "DataLayers/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1691?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1691"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Pathoschild.FastAnimations",
+      "name": "Fast Animations",
+      "version": "1.16.2",
+      "manifest": "FastAnimations/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1089?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1089"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Pathoschild.LookupAnything",
+      "name": "Lookup Anything",
+      "version": "1.55.0",
+      "manifest": "LookupAnything/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/541?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:541"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "PeacefulEnd.CustomCompanions",
+      "name": "Custom Companions",
+      "version": "5.1.0",
+      "manifest": "CustomCompanions/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/8626?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:8626"
+      ],
+      "requires": []
+    },
+    {
+      "id": "PeacefulEnd.DynamicReflections",
+      "name": "Dynamic Reflections",
+      "version": "4.0.1",
+      "manifest": "DynamicReflections/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/12831?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:12831"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "PeacefulEnd.FashionSense",
+      "name": "Fashion Sense",
+      "version": "7.5.0",
+      "manifest": "FashionSense/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/9969?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:9969"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Rafseazz.RidgesideVillage",
+      "name": "Ridgeside Village [SMAPI component]",
+      "version": "2.5.17",
+      "manifest": "Ridgeside Village/RidgesideVillage/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7286?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:-1"
+      ],
+      "requires": [
+        "Pathoschild.ContentPatcher",
+        "spacechase0.SpaceCore"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Rafseazz.RSVCC",
+      "name": "Ridgeside Village [Custom Companions component]",
+      "version": "2.5.17",
+      "manifest": "Ridgeside Village/[CC] Ridgeside Village/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7286?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:-1"
+      ],
+      "requires": [
+        "spacechase0.SpaceCore",
+        "PeacefulEnd.CustomCompanions"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Rafseazz.RSVCP",
+      "name": "Ridgeside Village [Content Patcher component]",
+      "version": "2.5.17",
+      "manifest": "Ridgeside Village/[CP] Ridgeside Village/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7286?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:7286"
+      ],
+      "requires": [
+        "Rafseazz.RidgesideVillage",
+        "PeacefulEnd.CustomCompanions",
+        "spacechase0.SpaceCore",
+        "Pathoschild.ContentPatcher"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "Rafseazz.RSVFTM",
+      "name": "Ridgeside Village [Farm Type Manager component]",
+      "version": "2.5.17",
+      "manifest": "Ridgeside Village/[FTM] Ridgeside Village/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/7286?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:-1"
+      ],
+      "requires": [
+        "Esca.FarmTypeManager"
+      ]
+    },
+    {
+      "id": "Rakiin.AutomaticGates",
+      "name": "AutomaticGates",
+      "version": "2.5.5",
+      "manifest": "AutomaticGates/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/3109?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:3109"
+      ],
+      "requires": []
+    },
+    {
+      "id": "shekurika.WaterFish",
+      "name": "Visible Fish",
+      "version": "0.4.2",
+      "manifest": "VisibleFish/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/8897?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:8897"
+      ],
+      "requires": []
+    },
+    {
+      "id": "SkullCavernElevator",
+      "name": "SkullCavernElevator",
+      "version": "1.6.2",
+      "manifest": "SkullCavernElevator/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/963?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:963"
+      ],
+      "requires": []
+    },
+    {
+      "id": "spacechase0.BiggerBackpack",
+      "name": "Bigger Backpack",
+      "version": "7.3",
+      "manifest": "BiggerBackpack/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1845?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1845",
+        "Chucklefish:5191"
+      ],
+      "requires": [
+        "bcmpinc.StardewHack"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "spacechase0.GenericModConfigMenu",
+      "name": "Generic Mod Config Menu",
+      "version": "1.16.0",
+      "manifest": "GenericModConfigMenu/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/5098?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:5098"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "spacechase0.SpaceCore",
+      "name": "SpaceCore",
+      "version": "1.28.4",
+      "manifest": "SpaceCore/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/1348?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:1348"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "thespbgamer.ZoomLevel",
+      "name": "Zoom Level",
+      "version": "4.5.1",
+      "manifest": "ZoomLevel/manifest.json",
+      "sources": [
+        "https://github.com/thespbgamer/ZoomLevel/releases",
+        "https://www.nexusmods.com/stardewvalley/mods/7363?tab=files"
+      ],
+      "updateKeys": [
+        "GitHub:thespbgamer/ZoomLevel",
+        "Nexus:7363",
+        "CurseForge:714275"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "YunHikari.PredictReactionToGift",
+      "name": "PredictReactionToGift",
+      "version": "1.0.5",
+      "manifest": "PredictReactionToGift/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/28556?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:28556"
+      ],
+      "requires": [],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "YunHikari.Reciprocate",
+      "name": "Reciprocate",
+      "version": "1.1.2",
+      "manifest": "Reciprocate/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/17714?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:17714"
+      ],
+      "requires": [
+        "YunHikari.SorryLabCore"
+      ],
+      "chinese": [
+        "zh.json"
+      ]
+    },
+    {
+      "id": "YunHikari.SorryLabCore",
+      "name": "*SorryLabCore*",
+      "version": "1.0.14",
+      "manifest": "SorryLabCore/manifest.json",
+      "sources": [
+        "https://www.nexusmods.com/stardewvalley/mods/29793?tab=files"
+      ],
+      "updateKeys": [
+        "Nexus:29793"
+      ],
+      "requires": []
+    }
+  ],
+  "retiredIds": [
+    "Annosz.UiInfoSuite2",
+    "phuicmt.SDVRadiance",
+    "berkayylmao.InfiniteZoom",
+    "misscoriel.sitnrelax",
+    "flashshifter.GrandpasFarm",
+    "N3cro_92.WorldMap-SVE-GpF"
+  ]
+}

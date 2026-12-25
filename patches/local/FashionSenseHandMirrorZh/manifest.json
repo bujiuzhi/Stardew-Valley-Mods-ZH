@@ -1,0 +1,1 @@
+{"Name":"Fashion Sense 手持镜简中补丁","Author":"Local","Version":"1.0.0","Description":"为 Fashion Sense 的手持镜补齐简体中文道具名称和说明。","UniqueID":"Local.FashionSenseHandMirrorZh","ContentPackFor":{"UniqueID":"Pathoschild.ContentPatcher"},"Dependencies":[{"UniqueID":"PeacefulEnd.FashionSense","MinimumVersion":"7.5.0","IsRequired":true}]}

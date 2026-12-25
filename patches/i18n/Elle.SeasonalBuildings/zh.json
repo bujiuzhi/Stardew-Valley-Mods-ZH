@@ -1,0 +1,232 @@
+{
+  // ===== 配置项名称翻译 =====
+  "config.Color Palette.name": "调色板",
+  "config.Building Theme.name": "建筑主题",
+  "config.Farmhouse Decor.name": "农舍装饰",
+  "config.Farmhouse Style.name": "农舍风格",
+  "config.Farmhouse Material.name": "农舍材质",
+  "config.Farmhouse Color.name": "农舍颜色",
+  "config.Barn.name": "谷仓",
+  "config.Big Barn.name": "大型谷仓",
+  "config.Deluxe Barn.name": "豪华谷仓",
+  "config.Coop.name": "鸡舍",
+  "config.Big Coop.name": "大型鸡舍",
+  "config.Deluxe Coop.name": "豪华鸡舍",
+  "config.Log Cabin.name": "原木小屋",
+  "config.Log Cabin Decor.name": "原木小屋装饰",
+  "config.Plank Cabin.name": "木板小屋",
+  "config.Plank Cabin Decor.name": "木板小屋装饰",
+  "config.Stone Cabin.name": "石头小屋",
+  "config.Stone Cabin Decor.name": "石头小屋装饰",
+  "config.Greenhouse.name": "温室",
+  "config.Gold Clock.name": "黄金钟",
+  "config.Gold Clock Hand Recolor.name": "黄金钟指针换色",
+  "config.Junimo Hut.name": "祝尼魔小屋",
+  "config.Themed Junimo Hut.name": "主题祝尼魔小屋",
+  "config.Desert Obelisk.name": "沙漠图腾柱",
+  "config.Earth Obelisk.name": "土之图腾柱",
+  "config.Island Obelisk.name": "姜岛图腾柱",
+  "config.Water Obelisk.name": "水之图腾柱",
+  "config.Mill.name": "磨坊",
+  "config.Shane Coop.name": "谢恩的鸡舍",
+  "config.Shed.name": "仓库",
+  "config.Big Shed.name": "大型仓库",
+  "config.Silo.name": "筒仓",
+  "config.Stable.name": "马厩",
+  "config.Well.name": "水井",
+  "config.Slime Hutch.name": "史莱姆屋",
+  "config.Wood Fence Recolor.name": "木栅栏换色",
+  "config.Stone Fence Recolor.name": "石栅栏换色",
+  "config.Iron Fence Recolor.name": "铁栅栏换色",
+  "config.Hardwood Fence Recolor.name": "硬木栅栏换色",
+  "config.Shipping Bin Recolor.name": "出货箱换色",
+  "config.Mini Shipping Bin Recolor.name": "迷你出货箱换色",
+  "config.Mailbox Recolor.name": "信箱换色",
+  "config.Fish Pond Recolor.name": "鱼塘换色",
+  "config.Fish Pond Seasons.name": "鱼塘季节变化",
+  "config.Island Farmhouse.name": "姜岛农舍",
+  "config.Farm Obelisk.name": "农场图腾柱",
+  "config.Island Mailbox.name": "姜岛信箱",
+
+  // ===== 选项值翻译 =====
+  // Color Palette
+  "config.Color Palette.values.Elle": "Elle",
+  "config.Color Palette.values.Vanilla": "原版",
+  "config.Color Palette.values.Starblue": "星蓝",
+  "config.Color Palette.values.Eemie": "Eemie",
+  "config.Color Palette.values.Earthy": "大地",
+  "config.Color Palette.values.Foliage": "叶色",
+  "config.Color Palette.values.Wittily": "Wittily",
+
+  // Building Theme
+  "config.Building Theme.values.Color": "彩色",
+  "config.Building Theme.values.White": "白色",
+  "config.Building Theme.values.Brick": "砖块",
+
+  // Farmhouse Decor 以及所有 True/False 开关
+  "config.Farmhouse Decor.values.True": "开启",
+  "config.Farmhouse Decor.values.False": "关闭",
+
+  // Farmhouse Style
+  "config.Farmhouse Style.values.Rustic": "乡村",
+  "config.Farmhouse Style.values.Vanilla": "原版",
+  "config.Farmhouse Style.values.Greenhouse": "温室",
+  "config.Farmhouse Style.values.StainedGlass": "彩绘玻璃",
+  "config.Farmhouse Style.values.Cabin": "小屋",
+  "config.Farmhouse Style.values.Manor": "庄园",
+  "config.Farmhouse Style.values.Cottage": "村舍",
+  "config.Farmhouse Style.values.Lodge": "木屋",
+  "config.Farmhouse Style.values.False": "关闭",
+
+  // Farmhouse Material
+  "config.Farmhouse Material.values.Wood": "木材",
+  "config.Farmhouse Material.values.Stone": "石材",
+
+  // Farmhouse Color
+  "config.Farmhouse Color.values.Red": "红色",
+  "config.Farmhouse Color.values.Pink": "粉色",
+  "config.Farmhouse Color.values.Purple": "紫色",
+  "config.Farmhouse Color.values.Blue": "蓝色",
+  "config.Farmhouse Color.values.Teal": "蓝绿色",
+  "config.Farmhouse Color.values.Green": "绿色",
+  "config.Farmhouse Color.values.Yellow": "黄色",
+  "config.Farmhouse Color.values.White": "白色",
+  "config.Farmhouse Color.values.Grey": "灰色",
+  "config.Farmhouse Color.values.Black": "黑色",
+
+  // Barn 等建筑选项 (New/Old/False)
+  "config.Barn.values.New": "新版",
+  "config.Barn.values.Old": "旧版",
+  "config.Barn.values.False": "关闭",
+  "config.Big Barn.values.New": "新版",
+  "config.Big Barn.values.Old": "旧版",
+  "config.Big Barn.values.False": "关闭",
+  "config.Deluxe Barn.values.New": "新版",
+  "config.Deluxe Barn.values.Old": "旧版",
+  "config.Deluxe Barn.values.False": "关闭",
+  "config.Coop.values.New": "新版",
+  "config.Coop.values.Old": "旧版",
+  "config.Coop.values.False": "关闭",
+  "config.Big Coop.values.New": "新版",
+  "config.Big Coop.values.Old": "旧版",
+  "config.Big Coop.values.False": "关闭",
+  "config.Deluxe Coop.values.New": "新版",
+  "config.Deluxe Coop.values.Old": "旧版",
+  "config.Deluxe Coop.values.False": "关闭",
+  "config.Log Cabin.values.New": "新版",
+  "config.Log Cabin.values.Old": "旧版",
+  "config.Log Cabin.values.False": "关闭",
+  "config.Plank Cabin.values.New": "新版",
+  "config.Plank Cabin.values.Old": "旧版",
+  "config.Plank Cabin.values.False": "关闭",
+  "config.Stone Cabin.values.New": "新版",
+  "config.Stone Cabin.values.Old": "旧版",
+  "config.Stone Cabin.values.False": "关闭",
+  "config.Shane Coop.values.New": "新版",
+  "config.Shane Coop.values.Old": "旧版",
+  "config.Shane Coop.values.False": "关闭",
+
+  // Greenhouse
+  "config.Greenhouse.values.Wood": "木质",
+  "config.Greenhouse.values.Stone": "石质",
+  "config.Greenhouse.values.False": "关闭",
+
+  // Gold Clock
+  "config.Gold Clock.values.New": "新版",
+  "config.Gold Clock.values.Old": "旧版",
+  "config.Gold Clock.values.Original": "原版",
+  "config.Gold Clock.values.False": "关闭",
+
+  // Gold Clock Hand Recolor
+  "config.Gold Clock Hand Recolor.values.True": "开启",
+  "config.Gold Clock Hand Recolor.values.False": "关闭",
+
+  // Junimo Hut
+  "config.Junimo Hut.values.Natural": "自然",
+  "config.Junimo Hut.values.Built": "人造",
+  "config.Junimo Hut.values.False": "关闭",
+
+  // Themed Junimo Hut
+  "config.Themed Junimo Hut.values.True": "开启",
+  "config.Themed Junimo Hut.values.False": "关闭",
+
+  // Desert Obelisk 等四类图腾柱
+  "config.Desert Obelisk.values.New": "新版",
+  "config.Desert Obelisk.values.Old": "旧版",
+  "config.Desert Obelisk.values.Original": "原版",
+  "config.Desert Obelisk.values.False": "关闭",
+  "config.Earth Obelisk.values.New": "新版",
+  "config.Earth Obelisk.values.Old": "旧版",
+  "config.Earth Obelisk.values.Original": "原版",
+  "config.Earth Obelisk.values.False": "关闭",
+  "config.Island Obelisk.values.New": "新版",
+  "config.Island Obelisk.values.Old": "旧版",
+  "config.Island Obelisk.values.Original": "原版",
+  "config.Island Obelisk.values.False": "关闭",
+  "config.Water Obelisk.values.New": "新版",
+  "config.Water Obelisk.values.Old": "旧版",
+  "config.Water Obelisk.values.Original": "原版",
+  "config.Water Obelisk.values.False": "关闭",
+
+  // Mill
+  "config.Mill.values.Closed": "关闭",
+  "config.Mill.values.Open": "打开",
+  "config.Mill.values.False": "关闭",
+
+  // Shed & Big Shed
+  "config.Shed.values.Old": "旧版",
+  "config.Shed.values.New": "新版",
+  "config.Shed.values.Original": "原版",
+  "config.Shed.values.False": "关闭",
+  "config.Big Shed.values.Old": "旧版",
+  "config.Big Shed.values.New": "新版",
+  "config.Big Shed.values.Original": "原版",
+  "config.Big Shed.values.False": "关闭",
+
+  // Silo
+  "config.Silo.values.Stone": "石质",
+  "config.Silo.values.Wood": "木质",
+  "config.Silo.values.False": "关闭",
+
+  // Stable
+  "config.Stable.values.Stone": "石质",
+  "config.Stable.values.Wood": "木质",
+  "config.Stable.values.False": "关闭",
+
+  // Well
+  "config.Well.values.Stone": "石质",
+  "config.Well.values.Wood": "木质",
+  "config.Well.values.False": "关闭",
+
+  // Slime Hutch (注意值是小写 true/false)
+  "config.Slime Hutch.values.true": "开启",
+  "config.Slime Hutch.values.false": "关闭",
+
+  // 各种 Recolor 开关
+  "config.Wood Fence Recolor.values.True": "开启",
+  "config.Wood Fence Recolor.values.False": "关闭",
+  "config.Stone Fence Recolor.values.True": "开启",
+  "config.Stone Fence Recolor.values.False": "关闭",
+  "config.Iron Fence Recolor.values.True": "开启",
+  "config.Iron Fence Recolor.values.False": "关闭",
+  "config.Hardwood Fence Recolor.values.True": "开启",
+  "config.Hardwood Fence Recolor.values.False": "关闭",
+  "config.Shipping Bin Recolor.values.True": "开启",
+  "config.Shipping Bin Recolor.values.False": "关闭",
+  "config.Mini Shipping Bin Recolor.values.True": "开启",
+  "config.Mini Shipping Bin Recolor.values.False": "关闭",
+  "config.Mailbox Recolor.values.True": "开启",
+  "config.Mailbox Recolor.values.False": "关闭",
+  "config.Fish Pond Recolor.values.True": "开启",
+  "config.Fish Pond Recolor.values.False": "关闭",
+  "config.Fish Pond Seasons.values.True": "开启",
+  "config.Fish Pond Seasons.values.False": "关闭",
+
+  // 岛屿相关
+  "config.Island Farmhouse.values.True": "开启",
+  "config.Island Farmhouse.values.False": "关闭",
+  "config.Farm Obelisk.values.True": "开启",
+  "config.Farm Obelisk.values.False": "关闭",
+  "config.Island Mailbox.values.True": "开启",
+  "config.Island Mailbox.values.False": "关闭"
+}

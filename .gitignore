@@ -1,0 +1,9 @@
+*.zip
+*.7z
+*.log
+.env
+.env.*
+/downloads/
+/staging/
+/Mods/
+/Saves/
