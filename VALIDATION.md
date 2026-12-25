@@ -2,7 +2,16 @@
 
 2026-12-26（上海时间） · Windows · PowerShell 7.6.9 · 游戏 1.6.15 · SMAPI 4.5.2
 
-## GitHub 克隆与实机启动
+## 两个模组升级后的隔离启动
+
+Fashion Sense 7.6.0 取自 [作者发布包](https://github.com/Floogen/FashionSense/releases/tag/v7.6.0)。Passable Crops 1.3.2 取自 [作者源码](https://github.com/ncarigon/StardewValleyMods/tree/618be3d685c8793d3f0939fcdfa9f3687ebd6b31/PassableCrops)，使用 PowerShell 自带的 Roslyn 和本机游戏、SMAPI、Harmony 程序集编译为 Release DLL。仓库包含编译结果，换机无需编译。
+
+- 快照通过 71 个组件、11,676 个文件和 44 份汉化校验。新增文件为 Passable Crops 的 LICENSE。两个模组分别核对 78 和 32 条中文文本，未发现缺项或占位符差异。回归测试及首次安装演练通过。
+- 提交前重新下载 Fashion Sense 发布包，核对 DLL、依赖清单、模组清单和俄语语言表，均与仓库一致。按锁定提交重新编译 Passable Crops，DLL 的 SHA-256 与仓库一致。
+- 本机通过 Update 安装后，11,595 个静态文件通过校验。对照更新前备份，81 个配置及玩家数据文件、7 个主存档文件均无差异。配置按 JSON 内容比较，其余文件按 SHA-256 比较。
+- 隔离副本启动后，SMAPI 识别两个新版，加载 43 个模组和 28 个内容包。日志确认 Fashion Sense 修改了服装与工具数据，Passable Crops 接入了配置菜单。唯一错误为未连接 Steam。未进入存档，未实测换装或作物穿行。隐藏窗口无法正常关闭，核对进程路径后结束了测试进程。
+
+## 6798e85 的 GitHub 克隆与实机启动
 
 从 GitHub 私有仓库克隆 `master` 的 `6798e855294fe4b3545d5e0270a764f3d71a2cea`，在本机用原版游戏文件副本和独立用户目录模拟换机。通过官方 SMAPI 安装器的命令行模式安装，设置简体中文，按 README 使用 `-Mode Install -GamePath` 指向临时游戏目录。
 

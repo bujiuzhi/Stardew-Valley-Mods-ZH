@@ -1039,9 +1039,10 @@
     {
       "id": "NCarigon.PassableCrops",
       "name": "Passable Crops",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "manifest": "PassableCrops/manifest.json",
       "sources": [
+        "https://github.com/ncarigon/StardewValleyMods/tree/618be3d685c8793d3f0939fcdfa9f3687ebd6b31/PassableCrops",
         "https://www.nexusmods.com/stardewvalley/mods/15223?tab=files"
       ],
       "updateKeys": [
@@ -1275,9 +1276,10 @@
     {
       "id": "PeacefulEnd.FashionSense",
       "name": "Fashion Sense",
-      "version": "7.5.0",
+      "version": "7.6.0",
       "manifest": "FashionSense/manifest.json",
       "sources": [
+        "https://github.com/Floogen/FashionSense/releases/tag/v7.6.0",
         "https://www.nexusmods.com/stardewvalley/mods/9969?tab=files"
       ],
       "updateKeys": [
