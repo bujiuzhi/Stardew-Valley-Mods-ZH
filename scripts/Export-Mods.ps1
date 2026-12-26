@@ -59,9 +59,9 @@ if ($Sync) {
 $files=@{}
 foreach ($file in Get-RegularFiles $source) {
     $relative=Get-RelativeName $source $file
-    if (Test-ExcludedFile $relative) {
+    if ((Test-ExcludedFile $relative) -or (Test-PlayerFile $relative)) {
         if ($Sync) { continue }
-        throw "请先从仓库移出运行杂项 $relative"
+        throw '仓库 Mods 含运行杂项或玩家数据，请移到本机备份后重试。'
     }
     Assert-PortableFile $file $relative
     $files[$relative]=Get-Digest $file

@@ -4,6 +4,7 @@ function Get-StaticIndex([string]$Root,[switch]$Live,[switch]$SkipChinese) {
     foreach ($file in Get-RegularFiles $Root) {
         $relative=Get-RelativeName $Root $file
         if ($Live -and ((Test-MutableFile $relative) -or (Test-ExcludedFile $relative))) { continue }
+        if (!$Live -and (Test-PlayerFile $relative)) { throw '公开快照不能包含玩家数据。' }
         if ($SkipChinese -and $relative -match '/i18n/zh(-CN)?\.json$') { continue }
         $index[$relative]=Get-Digest $file
     }

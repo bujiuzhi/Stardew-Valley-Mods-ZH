@@ -2,7 +2,8 @@
 .SYNOPSIS
 从仓库校验并安装模组，备份或切换失败时保留原环境。
 .PARAMETER Mode
-Install 完整复制当前包。Update 适用于朋友首次安装和后续更新，仅使用本机玩家数据并合并配置。
+Update 用于首次安装或保留本机进度更新。Reset 备份后替换当前 Mods，不迁移任何玩家数据。
+Install 完整复制仓库快照，拒绝未知组件。
 .PARAMETER GamePath
 实际安装时校验游戏及 SMAPI，多个游戏安装时须指定目录。
 .PARAMETER StageOnly
@@ -14,7 +15,7 @@ Install 完整复制当前包。Update 适用于朋友首次安装和后续更�
 #>
 [CmdletBinding(SupportsShouldProcess)]
 param(
-    [ValidateSet('Install','Update')][string]$Mode='Install',
+    [ValidateSet('Install','Update','Reset')][string]$Mode='Install',
     [string]$GamePath,
     [switch]$StageOnly,
     [string[]]$ResetConfigFor,
@@ -35,6 +36,11 @@ if (!$StageOnly -or $update) {
     if (![IO.Directory]::Exists($current)) { throw '请先安装 SMAPI 并确认游戏的 Mods 目录。' }
     Assert-GameStopped
     $previousFiles=@(Get-RegularFiles $current)
+}
+if (!$StageOnly -and $Mode -eq 'Reset') {
+    # 保留原 Mods 直到新包和完整备份均通过校验，未知的旧模组也可回滚。
+    Write-Host "重置仅替换 $current，原有 $($previousFiles.Count) 个文件将先备份。保留 Mods_disabled 和主存档。"
+} elseif (!$StageOnly -or $update) {
     $history=Get-Settings "$game/.sdv-install.json"
     $known=@{}
     if ($update -and $history.components) { $known=$history.components }
@@ -64,13 +70,6 @@ $state=New-InstallState
 Copy-Tree $source $stage
 & "$PSScriptRoot/Test-Mods.ps1" -ModsPath $stage
 if ($update) {
-    # 运行进度只从本机迁移。只修改新建的隔离副本。
-    foreach ($file in Get-RegularFiles $stage) {
-        $relative=Get-RelativeName $stage $file
-        if (Test-PlayerFile $relative) {
-            [IO.File]::Delete($file)
-        }
-    }
     foreach ($file in $previousFiles) {
         $relative=Get-RelativeName $current $file
         if (!(Test-PlayerFile $relative)) { continue }

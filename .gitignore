@@ -18,3 +18,7 @@
 /Mods/**/.sdv-settings.json
 /Mods/**/*.bak
 /Mods/**/*.tmp
+/Mods/**/config.players/
+/Mods/**/Saves/
+/Mods/**/*.save
+/Mods/**/data/*[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]*.json

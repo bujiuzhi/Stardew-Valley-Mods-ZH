@@ -28,12 +28,16 @@ try {
     }
     if (Test-MutableFile 'Sample/Data/festival.json') { throw '误排除资源文件' }
     foreach ($file in 'Sample/config.players/config.json','Sample/Saves/config.json','Sample/data/农场_12345678.json','Sample/data/1.save') {
-        if (!(Test-PlayerFile $file)) { throw "分享包漏掉玩家数据 $file" }
+        if (!(Test-PlayerFile $file)) { throw "快照漏掉玩家数据 $file" }
     }
     foreach ($file in 'Sample/config.json','Sample/i18n/zh.json','Sample/data/spring.json') {
-        if (Test-PlayerFile $file) { throw "分享包误排除配置或资源 $file" }
+        if (Test-PlayerFile $file) { throw "快照误排除配置或资源 $file" }
     }
     'fixture' | Set-Content "$fixture/desktop.ini"
+    'private' | Set-Content "$fixture/player.save"
+    Assert-Rejection {Get-StaticIndex $fixture} '公开快照不能包含玩家数据'
+    if ((Get-StaticIndex $fixture -Live).Count) { throw '运行目录不应计入玩家数据' }
+    [IO.File]::Delete("$fixture/player.save")
     if ((Get-StaticIndex $fixture -Live).Count -ne 0 -or (Get-StaticIndex $fixture).Count -ne 1) {
         throw '已运行目录和仓库的杂项校验范围错误'
     }
@@ -84,6 +88,8 @@ try {
     # 本次只测试临时目录，不要求玩家退出真实游戏。
     function Assert-GameStopped { Write-Verbose '临时目录测试' }
     $state|ConvertTo-Json -Depth 10|Set-Content "$testRoot/.sdv-install.json"
+    $disabled=New-Item -ItemType Directory -Path "$testRoot/Mods_disabled"
+    '保留' | Set-Content -LiteralPath "$disabled/original.txt"
     $backup=New-PrivateBackup $testRoot "$testRoot/backups"
     Assert-Backup $backup
     Assert-Rejection {Switch-Mods $testRoot "$testRoot/not-created" $backup} 'Move'
@@ -97,6 +103,9 @@ try {
     }
     [IO.Directory]::Delete($collision,$false)
     Switch-Mods $testRoot $stage $backup
+    if ((Get-Content -LiteralPath "$disabled/original.txt") -ne '保留' -or (Test-Path "$backup/files/Mods_disabled")) {
+        throw '切换范围超出当前 Mods'
+    }
     $old=Get-VerifiedPrevious $testRoot $backup
     'changed'|Set-Content "$old/added.txt"
     Assert-Rejection {Get-VerifiedPrevious $testRoot $backup} '拒绝清理'
